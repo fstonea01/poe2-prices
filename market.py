@@ -47,7 +47,7 @@ def trades(markets, league):
     return out
 
 
-def values(hours, per_unit):
+def totals(hours):
     total = {}
     for h in hours.values():
         for item, l in h.items():
@@ -55,7 +55,11 @@ def values(hours, per_unit):
                 t = total.setdefault(item, {}).setdefault(cur, [0, 0])
                 t[0] += a
                 t[1] += b
-    return {i: max(b / a / per_unit[c] for c, (a, b) in l.items()) for i, l in total.items()}
+    return total
+
+
+def values(hours, per_unit):
+    return {i: max(b / a / per_unit[c] for c, (a, b) in l.items()) for i, l in totals(hours).items()}
 
 
 def main():
@@ -95,6 +99,7 @@ def main():
     if hours:
         prices["game"] = {i: float(f"{v:.6g}") for i, v in values(hours, prices["per_unit"]).items()}
         prices["game_hours"] = len(hours)
+        prices["game_detail"] = totals(hours)
     with open("prices.json.tmp", "w", encoding="utf-8") as f:
         json.dump(prices, f, ensure_ascii=False, sort_keys=True, indent=0)
     os.replace("prices.json.tmp", "prices.json")
