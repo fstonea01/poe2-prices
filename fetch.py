@@ -44,7 +44,7 @@ def exchange(j):
 
 def stash(j):
     return [{"name": x["name"], "base": x.get("baseType") or "", "variant": x.get("variant") or "",
-             "corrupted": bool(x.get("corrupted")), "value": x["primaryValue"], "listings": x.get("listingCount") or 0}
+             "corrupted": bool(x.get("corrupted")), "value": x["primaryValue"], "listings": x.get("listingCount") or 0, "icon": x.get("icon") or ""}
             for x in j["lines"] if x.get("name") and x.get("primaryValue") is not None]
 
 
