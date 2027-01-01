@@ -15,8 +15,6 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          for u in $(python3 -c "import json;d=json.load(open('prices.json'))['stash'];print(*[d[t][0]['icon'] for t in ('UniqueAccessories','UniqueWeapons','UniqueFlasks')])"); do curl -s -A FSTONE-of-exile-2 -o i.bin -w '%{http_code} %{content_type} %{size_download}\n' "$u"; file i.bin; done; rm -f i.bin
       - run: python3 fetch.py
       - uses: actions/cache/restore@v4
         with:
