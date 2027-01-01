@@ -4,7 +4,7 @@ on:
     - cron: "11,41 * * * *" # twice, as GitHub skips some; nothing is loaded again when nothing is new
   workflow_dispatch:
   push:
-    paths: ["fetch.py", ".github/workflows/prices.yml"]
+    paths: ["fetch.py", "market.py", ".github/workflows/prices.yml"]
 permissions:
   contents: write
 concurrency:
@@ -12,10 +12,22 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - run: python3 fetch.py
+      - uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: market-${{ github.run_id }}
+          restore-keys: market-
+      - run: python3 market.py
+        continue-on-error: true
+      - uses: actions/cache/save@v4
+        if: hashFiles('state/market.json') != ''
+        with:
+          path: state
+          key: market-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Save
         run: |
           git config user.name "github-actions[bot]"

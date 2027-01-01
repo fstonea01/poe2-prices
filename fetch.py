@@ -77,6 +77,7 @@ def main():
         old, tags = {}, {}
     out = {"league": league, "unit": old.get("unit"), "ex_per_unit": old.get("ex_per_unit"),
            "per_unit": old.get("per_unit") or {},
+           "game": old.get("game", {}), "game_hours": old.get("game_hours", 0),  # replaced by market.py
            "exchange": old.get("exchange", {}), "stash": old.get("stash", {}), "at": old.get("at", {})}
     now, failed = int(time.time()), []
     for kind, types, url, read in (("exchange", EXCHANGE, "exchange/current/overview", exchange),
@@ -94,7 +95,7 @@ def main():
                         unit = j["core"]["primary"]
                         ex = 1.0 if unit == "exalted" else 1 / got["Exalted Orb"]
                         if out["unit"] not in (None, unit):  # old values would mean something else
-                            out["exchange"], out["stash"], out["at"], out["per_unit"], tags = {}, {}, {}, {}, {}
+                            out["exchange"], out["stash"], out["at"], out["per_unit"], out["game"], tags = {}, {}, {}, {}, {}, {}
                         out["unit"], out["ex_per_unit"] = unit, ex
                     out[kind][t] = got
                     tags.pop(t, None)
