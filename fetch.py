@@ -76,6 +76,7 @@ def main():
     if old.get("league") != league:  # never mix leagues
         old, tags = {}, {}
     out = {"league": league, "unit": old.get("unit"), "ex_per_unit": old.get("ex_per_unit"),
+           "per_unit": old.get("per_unit") or {},
            "exchange": old.get("exchange", {}), "stash": old.get("stash", {}), "at": old.get("at", {})}
     now, failed = int(time.time()), []
     for kind, types, url, read in (("exchange", EXCHANGE, "exchange/current/overview", exchange),
@@ -93,7 +94,7 @@ def main():
                         unit = j["core"]["primary"]
                         ex = 1.0 if unit == "exalted" else 1 / got["Exalted Orb"]
                         if out["unit"] not in (None, unit):  # old values would mean something else
-                            out["exchange"], out["stash"], out["at"], tags = {}, {}, {}, {}
+                            out["exchange"], out["stash"], out["at"], out["per_unit"], tags = {}, {}, {}, {}, {}
                         out["unit"], out["ex_per_unit"] = unit, ex
                     out[kind][t] = got
                     tags.pop(t, None)
@@ -108,6 +109,10 @@ def main():
             time.sleep(PAUSE)
     if len(failed) == len(EXCHANGE) + len(STASH):
         sys.exit("nothing could be read")
+    for key, orb in (("ex", "Exalted Orb"), ("chaos", "Chaos Orb"), ("div", "Divine Orb")):
+        value = out["exchange"]["Currency"].get(orb)
+        if value:  # otherwise the last known rate stays
+            out["per_unit"][key] = 1 / value
     out["checked"], out["failed"] = now, failed
     write("prices.json", out)
     write("etags.json", tags)
