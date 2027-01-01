@@ -1,31 +1,31 @@
 {
 "at": {
-"Abyss": 1798783657,
-"Breach": 1798783657,
-"Currency": 1798783657,
-"Delirium": 1798783657,
-"Essences": 1798783657,
-"Expedition": 1798783657,
-"Forgemarks": 1798783657,
-"Fragments": 1798783657,
-"Idols": 1798783657,
-"LineageSupportGems": 1798783657,
-"PrecursorTablets": 1798783657,
-"Ritual": 1798783657,
-"Runes": 1798783657,
-"SoulCores": 1798783657,
-"UncutGems": 1798783657,
-"UniqueAccessories": 1798783657,
-"UniqueArmours": 1798783657,
-"UniqueCharms": 1798783657,
-"UniqueFlasks": 1798783657,
-"UniqueJewels": 1798783657,
-"UniqueSanctumRelics": 1798783657,
-"UniqueTablets": 1798783657,
-"UniqueWeapons": 1798783657,
-"Verisium": 1798783657
+"Abyss": 1798783873,
+"Breach": 1798783873,
+"Currency": 1798783873,
+"Delirium": 1798783873,
+"Essences": 1798783873,
+"Expedition": 1798783873,
+"Forgemarks": 1798783873,
+"Fragments": 1798783873,
+"Idols": 1798783873,
+"LineageSupportGems": 1798783873,
+"PrecursorTablets": 1798783873,
+"Ritual": 1798783873,
+"Runes": 1798783873,
+"SoulCores": 1798783873,
+"UncutGems": 1798783873,
+"UniqueAccessories": 1798783873,
+"UniqueArmours": 1798783873,
+"UniqueCharms": 1798783873,
+"UniqueFlasks": 1798783873,
+"UniqueJewels": 1798783873,
+"UniqueSanctumRelics": 1798783873,
+"UniqueTablets": 1798783873,
+"UniqueWeapons": 1798783873,
+"Verisium": 1798783873
 },
-"checked": 1798783657,
+"checked": 1798783873,
 "ex_per_unit": 331.45508783559825,
 "exchange": {
 "Abyss": {
@@ -1449,6 +1449,9576 @@
 "Ultimatum/TrialmasterKey1": 0.263673,
 "Ultimatum/TrialmasterKey2": 0.314688,
 "Ultimatum/TrialmasterKey3": 0.305044
+},
+"game_detail": {
+"Currency/Abyss/AbyssPinnacleKey": {
+"chaos": [
+146292,
+8625098
+],
+"div": [
+145879,
+541274
+],
+"ex": [
+2848,
+2850276
+]
+},
+"Currency/AbyssalBenchTicketArmour": {
+"chaos": [
+574007,
+131913
+],
+"div": [
+225884,
+4151
+],
+"ex": [
+531678,
+1767723
+]
+},
+"Currency/AbyssalBenchTicketArmourHigh": {
+"chaos": [
+138727,
+5536210
+],
+"div": [
+146409,
+363818
+],
+"ex": [
+3759,
+2678689
+]
+},
+"Currency/AbyssalBenchTicketArmourLow": {
+"chaos": [
+17029,
+18570
+],
+"div": [
+3748,
+535
+],
+"ex": [
+22296,
+291777
+]
+},
+"Currency/AbyssalBenchTicketBreach": {
+"chaos": [
+30085,
+551590
+],
+"div": [
+22768,
+28547
+],
+"ex": [
+658,
+174074
+]
+},
+"Currency/AbyssalBenchTicketJewel": {
+"chaos": [
+213779,
+1158714
+],
+"div": [
+95227,
+35783
+],
+"ex": [
+49401,
+4404648
+]
+},
+"Currency/AbyssalBenchTicketJewellery": {
+"chaos": [
+592102,
+789937
+],
+"div": [
+254361,
+23768
+],
+"ex": [
+218265,
+5662370
+]
+},
+"Currency/AbyssalBenchTicketJewelleryHigh": {
+"chaos": [
+105053,
+4212837
+],
+"div": [
+120256,
+303405
+],
+"ex": [
+2329,
+1756443
+]
+},
+"Currency/AbyssalBenchTicketJewelleryLow": {
+"chaos": [
+11276,
+7675
+],
+"div": [
+3340,
+197
+],
+"ex": [
+18846,
+200376
+]
+},
+"Currency/AbyssalBenchTicketWeapon": {
+"chaos": [
+539150,
+80282
+],
+"div": [
+239792,
+2971
+],
+"ex": [
+493764,
+1011071
+]
+},
+"Currency/AbyssalBenchTicketWeaponHigh": {
+"chaos": [
+113167,
+14002772
+],
+"div": [
+223794,
+1750279
+],
+"ex": [
+1404,
+3128566
+]
+},
+"Currency/AbyssalBenchTicketWeaponLow": {
+"chaos": [
+11141,
+5761
+],
+"div": [
+3961,
+292
+],
+"ex": [
+25689,
+173615
+]
+},
+"Currency/Breach/BreachPinnacleKey": {
+"chaos": [
+45393,
+5517561
+],
+"div": [
+75573,
+592558
+],
+"ex": [
+80,
+184822
+]
+},
+"Currency/Conquerors/EzomyteKey": {
+"chaos": [
+121390,
+2142104
+],
+"div": [
+98786,
+118924
+],
+"ex": [
+2137,
+702969
+]
+},
+"Currency/Conquerors/KaruiKey": {
+"chaos": [
+98948,
+5684695
+],
+"div": [
+98525,
+374086
+],
+"ex": [
+725,
+761095
+]
+},
+"Currency/Conquerors/MarakethKey": {
+"chaos": [
+95011,
+6229674
+],
+"div": [
+96574,
+416211
+],
+"ex": [
+606,
+713485
+]
+},
+"Currency/ConquerorsReforgeArmour": {
+"chaos": [
+749126,
+3712368
+],
+"div": [
+266917,
+87573
+],
+"ex": [
+74747,
+7342963
+]
+},
+"Currency/ConquerorsReforgeArmourHigh": {
+"chaos": [
+22012,
+2246926
+],
+"div": [
+27813,
+188281
+],
+"ex": [
+260,
+489215
+]
+},
+"Currency/ConquerorsReforgeArmourLow": {
+"chaos": [
+31227,
+3781
+],
+"div": [
+5091,
+136
+],
+"ex": [
+75595,
+102881
+]
+},
+"Currency/ConquerorsReforgeArmourModTier": {
+"chaos": [
+43809,
+7763
+],
+"div": [
+9496,
+302
+],
+"ex": [
+73386,
+158998
+]
+},
+"Currency/ConquerorsReforgeEzomyte": {
+"chaos": [
+213851,
+2717321
+],
+"div": [
+68932,
+63180
+],
+"ex": [
+12890,
+2886141
+]
+},
+"Currency/ConquerorsReforgeJewel": {
+"chaos": [
+82920,
+690635
+],
+"div": [
+21891,
+13845
+],
+"ex": [
+8705,
+1306431
+]
+},
+"Currency/ConquerorsReforgeJewellery": {
+"chaos": [
+207877,
+6112489
+],
+"div": [
+138868,
+263085
+],
+"ex": [
+8746,
+4865908
+]
+},
+"Currency/ConquerorsReforgeJewelleryHigh": {
+"chaos": [
+22762,
+2310524
+],
+"div": [
+33574,
+223417
+],
+"ex": [
+378,
+701568
+]
+},
+"Currency/ConquerorsReforgeJewelleryLow": {
+"chaos": [
+30012,
+13432
+],
+"div": [
+8443,
+287
+],
+"ex": [
+45922,
+327725
+]
+},
+"Currency/ConquerorsReforgeJewelleryModTier": {
+"chaos": [
+27932,
+64247
+],
+"div": [
+6277,
+1141
+],
+"ex": [
+18210,
+738348
+]
+},
+"Currency/ConquerorsReforgeKarui": {
+"chaos": [
+187468,
+2371998
+],
+"div": [
+72017,
+62531
+],
+"ex": [
+11728,
+2787051
+]
+},
+"Currency/ConquerorsReforgeMaraketh": {
+"chaos": [
+79618,
+71416
+],
+"div": [
+18505,
+1402
+],
+"ex": [
+35531,
+608200
+]
+},
+"Currency/ConquerorsReforgeVampireJewellery": {
+"chaos": [
+131304,
+411559
+],
+"div": [
+39496,
+8728
+],
+"ex": [
+17460,
+1002633
+]
+},
+"Currency/ConquerorsReforgeWeapon": {
+"chaos": [
+417855,
+5909640
+],
+"div": [
+218921,
+203524
+],
+"ex": [
+26816,
+7125751
+]
+},
+"Currency/ConquerorsReforgeWeaponHigh": {
+"chaos": [
+26878,
+2806838
+],
+"div": [
+37691,
+256554
+],
+"ex": [
+398,
+749454
+]
+},
+"Currency/ConquerorsReforgeWeaponLow": {
+"chaos": [
+53473,
+6238
+],
+"div": [
+10803,
+186
+],
+"ex": [
+111520,
+138853
+]
+},
+"Currency/ConquerorsReforgeWeaponModTier": {
+"chaos": [
+58697,
+36029
+],
+"div": [
+14473,
+805
+],
+"ex": [
+71332,
+747660
+]
+},
+"Currency/CurrencyAddEquipmentSocket": {
+"chaos": [
+862486,
+40844
+],
+"div": [
+482403,
+3131
+],
+"ex": [
+825170,
+621250
+]
+},
+"Currency/CurrencyAddEquipmentSocketShard": {
+"chaos": [
+2164,
+237
+],
+"div": [
+476,
+15
+],
+"ex": [
+4978,
+2722
+]
+},
+"Currency/CurrencyAddModToMagic": {
+"chaos": [
+5157930,
+58765
+],
+"div": [
+3441213,
+2925
+],
+"ex": [
+3874156,
+633614
+]
+},
+"Currency/CurrencyAddModToMagic2": {
+"chaos": [
+2495771,
+44998
+],
+"div": [
+1385393,
+2299
+],
+"ex": [
+2216871,
+544032
+]
+},
+"Currency/CurrencyAddModToMagic3": {
+"chaos": [
+2406547,
+7592760
+],
+"div": [
+3647042,
+734643
+],
+"ex": [
+385184,
+22759984
+]
+},
+"Currency/CurrencyAddModToRare": {
+"chaos": [
+128749785,
+5472651
+],
+"div": [
+361738301,
+1041155
+]
+},
+"Currency/CurrencyAddModToRare2": {
+"chaos": [
+3225496,
+641587
+],
+"div": [
+3123489,
+48431
+],
+"ex": [
+964502,
+5278998
+]
+},
+"Currency/CurrencyAddModToRare3": {
+"chaos": [
+527817,
+22845732
+],
+"div": [
+737294,
+2036971
+],
+"ex": [
+12723,
+10227432
+]
+},
+"Currency/CurrencyAddSkillGemSocket3": {
+"chaos": [
+57270,
+445
+],
+"div": [
+31191,
+106
+],
+"ex": [
+264142,
+13274
+]
+},
+"Currency/CurrencyAddSkillGemSocket4": {
+"chaos": [
+457640,
+37738
+],
+"div": [
+124502,
+1206
+],
+"ex": [
+433185,
+674084
+]
+},
+"Currency/CurrencyAddSkillGemSocket5": {
+"chaos": [
+1171529,
+5673889
+],
+"div": [
+754536,
+234742
+],
+"ex": [
+131130,
+13527314
+]
+},
+"Currency/CurrencyAfflictionShard": {
+"chaos": [
+4978825,
+2853752
+],
+"div": [
+1523709,
+55466
+],
+"ex": [
+522120,
+5497595
+]
+},
+"Currency/CurrencyArcaneFluxChaos": {
+"chaos": [
+57327,
+131185
+],
+"div": [
+11365,
+1858
+],
+"ex": [
+17483,
+726172
+]
+},
+"Currency/CurrencyArcaneFluxCold": {
+"chaos": [
+101916,
+136718
+],
+"div": [
+20675,
+2041
+],
+"ex": [
+41560,
+1031271
+]
+},
+"Currency/CurrencyArcaneFluxFire": {
+"chaos": [
+111383,
+145589
+],
+"div": [
+20466,
+2104
+],
+"ex": [
+42512,
+1053893
+]
+},
+"Currency/CurrencyArcaneFluxLightning": {
+"chaos": [
+104248,
+124150
+],
+"div": [
+21771,
+2024
+],
+"ex": [
+44684,
+992588
+]
+},
+"Currency/CurrencyArmourQuality": {
+"chaos": [
+8121555,
+760896
+],
+"div": [
+6645920,
+47707
+],
+"ex": [
+4009043,
+7088248
+]
+},
+"Currency/CurrencyBreachShard": {
+"chaos": [
+10791359,
+424676
+],
+"div": [
+3762430,
+9431
+],
+"ex": [
+2113610,
+1626637
+]
+},
+"Currency/CurrencyConquerorsBloodboundEssence": {
+"chaos": [
+680,
+10323
+],
+"div": [
+294,
+454
+],
+"ex": [
+35,
+2649
+]
+},
+"Currency/CurrencyConquerorsSanguarEssence": {
+"chaos": [
+236,
+705
+],
+"div": [
+45,
+36
+],
+"ex": [
+122,
+5713
+]
+},
+"Currency/CurrencyCorrupt": {
+"chaos": [
+9845475,
+1592235
+],
+"div": [
+10347729,
+113771
+],
+"ex": [
+1860714,
+8336139
+]
+},
+"Currency/CurrencyCorruptedEssenceAbyss": {
+"chaos": [
+121164,
+80224
+],
+"div": [
+55515,
+2889
+],
+"ex": [
+88438,
+916734
+]
+},
+"Currency/CurrencyCorruptedEssenceBreach": {
+"chaos": [
+81234,
+194861
+],
+"div": [
+26509,
+4478
+],
+"ex": [
+23793,
+1093107
+]
+},
+"Currency/CurrencyCorruptedEssenceDelirium": {
+"chaos": [
+9436,
+10221
+],
+"div": [
+2400,
+254
+],
+"ex": [
+8215,
+116200
+]
+},
+"Currency/CurrencyCorruptedEssenceHorror": {
+"chaos": [
+54023,
+1058783
+],
+"div": [
+22352,
+29893
+],
+"ex": [
+4415,
+1411939
+]
+},
+"Currency/CurrencyCorruptedEssenceHysteria": {
+"chaos": [
+48613,
+478429
+],
+"div": [
+12744,
+8830
+],
+"ex": [
+5688,
+965511
+]
+},
+"Currency/CurrencyCorruptedEssenceInsanity": {
+"chaos": [
+16787,
+44519
+],
+"div": [
+3225,
+698
+],
+"ex": [
+8545,
+235628
+]
+},
+"Currency/CurrencyDuplicate": {
+"div": [
+3483,
+12385728
+]
+},
+"Currency/CurrencyEssenceAlly": {
+"chaos": [
+50,
+104
+],
+"div": [
+36,
+6
+],
+"ex": [
+390,
+2859
+]
+},
+"Currency/CurrencyEssenceAttack": {
+"chaos": [
+73,
+64
+],
+"div": [
+23,
+4
+],
+"ex": [
+280,
+333
+]
+},
+"Currency/CurrencyEssenceAttribute": {
+"chaos": [
+111,
+122
+],
+"div": [
+68,
+36
+],
+"ex": [
+723,
+3243
+]
+},
+"Currency/CurrencyEssenceCaster": {
+"chaos": [
+161,
+283
+],
+"div": [
+60,
+10
+],
+"ex": [
+986,
+3249
+]
+},
+"Currency/CurrencyEssenceChaos": {
+"chaos": [
+87,
+105
+],
+"div": [
+28,
+13
+],
+"ex": [
+1079,
+4707
+]
+},
+"Currency/CurrencyEssenceCold": {
+"chaos": [
+107,
+96
+],
+"div": [
+4,
+1
+],
+"ex": [
+381,
+540
+]
+},
+"Currency/CurrencyEssenceColdResist": {
+"chaos": [
+255,
+261
+],
+"div": [
+24,
+5
+],
+"ex": [
+2111,
+5136
+]
+},
+"Currency/CurrencyEssenceCritical": {
+"chaos": [
+53,
+196
+],
+"div": [
+7,
+7
+],
+"ex": [
+321,
+1193
+]
+},
+"Currency/CurrencyEssenceDefences": {
+"chaos": [
+644,
+736
+],
+"div": [
+276,
+29
+],
+"ex": [
+2153,
+11958
+]
+},
+"Currency/CurrencyEssenceFire": {
+"chaos": [
+116,
+67
+],
+"div": [
+3,
+1
+],
+"ex": [
+319,
+519
+]
+},
+"Currency/CurrencyEssenceFireResist": {
+"chaos": [
+458,
+390
+],
+"div": [
+2,
+1
+],
+"ex": [
+1986,
+5194
+]
+},
+"Currency/CurrencyEssenceLife": {
+"chaos": [
+2942,
+2096
+],
+"div": [
+200,
+57
+],
+"ex": [
+5663,
+47439
+]
+},
+"Currency/CurrencyEssenceLightning": {
+"chaos": [
+225,
+228
+],
+"div": [
+7,
+5
+],
+"ex": [
+761,
+1372
+]
+},
+"Currency/CurrencyEssenceLightningResist": {
+"chaos": [
+145,
+318
+],
+"div": [
+18,
+8
+],
+"ex": [
+1691,
+4044
+]
+},
+"Currency/CurrencyEssenceMana": {
+"chaos": [
+86,
+50
+],
+"div": [
+12,
+4
+],
+"ex": [
+408,
+346
+]
+},
+"Currency/CurrencyEssencePhysical": {
+"chaos": [
+3469,
+8721
+],
+"div": [
+617,
+127
+],
+"ex": [
+4098,
+120058
+]
+},
+"Currency/CurrencyEssenceRarity": {
+"chaos": [
+2506,
+7388
+],
+"div": [
+316,
+102
+],
+"ex": [
+1575,
+67648
+]
+},
+"Currency/CurrencyEssenceSpeed": {
+"chaos": [
+760,
+669
+],
+"div": [
+188,
+3521
+],
+"ex": [
+1806,
+16363
+]
+},
+"Currency/CurrencyEssenceSpeedCaster": {
+"chaos": [
+40,
+24
+],
+"div": [
+21,
+21
+],
+"ex": [
+329,
+711
+]
+},
+"Currency/CurrencyFlaskQuality": {
+"chaos": [
+873246,
+113444
+],
+"div": [
+368151,
+3792
+],
+"ex": [
+500424,
+1221460
+]
+},
+"Currency/CurrencyFractureRare": {
+"chaos": [
+262700,
+15467547
+],
+"div": [
+335455,
+1255192
+],
+"ex": [
+4549,
+4926157
+]
+},
+"Currency/CurrencyGemQuality": {
+"chaos": [
+3298074,
+600336
+],
+"div": [
+1663642,
+23222
+],
+"ex": [
+1267850,
+4175800
+]
+},
+"Currency/CurrencyGreaterEssenceAlly": {
+"chaos": [
+14331,
+2651
+],
+"div": [
+3896,
+76
+],
+"ex": [
+24587,
+42848
+]
+},
+"Currency/CurrencyGreaterEssenceAttack": {
+"chaos": [
+1171,
+70
+],
+"div": [
+361,
+10
+],
+"ex": [
+3594,
+423
+]
+},
+"Currency/CurrencyGreaterEssenceAttribute": {
+"chaos": [
+5369,
+691
+],
+"div": [
+679,
+21
+],
+"ex": [
+5968,
+4365
+]
+},
+"Currency/CurrencyGreaterEssenceCaster": {
+"chaos": [
+11536,
+1716
+],
+"div": [
+2220,
+136
+],
+"ex": [
+24980,
+11931
+]
+},
+"Currency/CurrencyGreaterEssenceChaos": {
+"chaos": [
+23151,
+9180
+],
+"div": [
+5871,
+296
+],
+"ex": [
+38097,
+179973
+]
+},
+"Currency/CurrencyGreaterEssenceCold": {
+"chaos": [
+1550,
+109
+],
+"div": [
+413,
+12
+],
+"ex": [
+4716,
+986
+]
+},
+"Currency/CurrencyGreaterEssenceColdResist": {
+"chaos": [
+21310,
+2884
+],
+"div": [
+6990,
+121
+],
+"ex": [
+47010,
+49423
+]
+},
+"Currency/CurrencyGreaterEssenceCritical": {
+"chaos": [
+14180,
+2686
+],
+"div": [
+2650,
+103
+],
+"ex": [
+19195,
+23871
+]
+},
+"Currency/CurrencyGreaterEssenceDefences": {
+"chaos": [
+32417,
+1749
+],
+"div": [
+5583,
+104
+],
+"ex": [
+51199,
+26665
+]
+},
+"Currency/CurrencyGreaterEssenceFire": {
+"chaos": [
+1627,
+134
+],
+"div": [
+371,
+12
+],
+"ex": [
+4753,
+1129
+]
+},
+"Currency/CurrencyGreaterEssenceFireResist": {
+"chaos": [
+24633,
+3367
+],
+"div": [
+6846,
+161
+],
+"ex": [
+46466,
+56398
+]
+},
+"Currency/CurrencyGreaterEssenceLife": {
+"chaos": [
+16740,
+1464
+],
+"div": [
+5399,
+85
+],
+"ex": [
+41371,
+13278
+]
+},
+"Currency/CurrencyGreaterEssenceLightning": {
+"chaos": [
+2232,
+223
+],
+"div": [
+296,
+9
+],
+"ex": [
+7612,
+4114
+]
+},
+"Currency/CurrencyGreaterEssenceLightningResist": {
+"chaos": [
+20791,
+2790
+],
+"div": [
+5880,
+137
+],
+"ex": [
+41691,
+46373
+]
+},
+"Currency/CurrencyGreaterEssenceMana": {
+"chaos": [
+2279,
+92
+],
+"div": [
+507,
+10
+],
+"ex": [
+6949,
+726
+]
+},
+"Currency/CurrencyGreaterEssencePhysical": {
+"chaos": [
+74848,
+10516
+],
+"div": [
+17546,
+347
+],
+"ex": [
+94608,
+161236
+]
+},
+"Currency/CurrencyGreaterEssenceRarity": {
+"chaos": [
+127513,
+155859
+],
+"div": [
+43653,
+3983
+],
+"ex": [
+71112,
+1413422
+]
+},
+"Currency/CurrencyGreaterEssenceSpeed": {
+"chaos": [
+61809,
+39815
+],
+"div": [
+22752,
+1310
+],
+"ex": [
+76982,
+703635
+]
+},
+"Currency/CurrencyGreaterEssenceSpeedCaster": {
+"chaos": [
+2299,
+256
+],
+"div": [
+348,
+17
+],
+"ex": [
+5542,
+1973
+]
+},
+"Currency/CurrencyHinekorasLock": {
+"chaos": [
+10,
+88346
+],
+"div": [
+13383,
+9455820
+]
+},
+"Currency/CurrencyIdentification": {
+"chaos": [
+9206836,
+6743
+],
+"div": [
+3581688,
+240
+],
+"ex": [
+7829625,
+75001
+]
+},
+"Currency/CurrencyIncursionCasterWeaponQuality": {
+"chaos": [
+17427,
+1019
+],
+"div": [
+12043,
+120
+],
+"ex": [
+13063,
+6175
+]
+},
+"Currency/CurrencyIncursionCorruptTablet": {
+"chaos": [
+75551,
+192577
+],
+"div": [
+23163,
+4452
+],
+"ex": [
+11835,
+532504
+]
+},
+"Currency/CurrencyIncursionDoubleCorrupt": {
+"chaos": [
+126397,
+4409022
+],
+"div": [
+127084,
+287229
+],
+"ex": [
+2604,
+1781151
+]
+},
+"Currency/CurrencyIncursionDoubleCorruptGem": {
+"chaos": [
+128020,
+945110
+],
+"div": [
+56058,
+27774
+],
+"ex": [
+7439,
+993155
+]
+},
+"Currency/CurrencyIncursionExtractAllSocketablesCurrency": {
+"chaos": [
+47791,
+2193806
+],
+"div": [
+25542,
+75995
+],
+"ex": [
+803,
+666124
+]
+},
+"Currency/CurrencyIncursionJewelleryQuality": {
+"chaos": [
+43689,
+1513037
+],
+"div": [
+64269,
+143753
+],
+"ex": [
+594,
+361827
+]
+},
+"Currency/CurrencyIncursionMartialWeaponQuality": {
+"chaos": [
+156377,
+2626677
+],
+"div": [
+216684,
+236979
+],
+"ex": [
+2989,
+877118
+]
+},
+"Currency/CurrencyIncursionModifySoulCore": {
+"chaos": [
+113937,
+1657824
+],
+"div": [
+118542,
+116914
+],
+"ex": [
+4857,
+1139340
+]
+},
+"Currency/CurrencyIncursionMutateCorruptionEnchantArmour": {
+"chaos": [
+5831,
+11090
+],
+"div": [
+1166,
+202
+],
+"ex": [
+2991,
+63459
+]
+},
+"Currency/CurrencyIncursionMutateCorruptionEnchantJewel": {
+"chaos": [
+2393,
+2495
+],
+"div": [
+658,
+54
+],
+"ex": [
+2887,
+29665
+]
+},
+"Currency/CurrencyIncursionMutateCorruptionEnchantJewellery": {
+"chaos": [
+12555,
+74462
+],
+"div": [
+2651,
+1224
+],
+"ex": [
+1346,
+153884
+]
+},
+"Currency/CurrencyIncursionMutateCorruptionEnchantWeapon": {
+"chaos": [
+2441,
+2880
+],
+"div": [
+1406,
+135
+],
+"ex": [
+3123,
+26219
+]
+},
+"Currency/CurrencyIncursionMutateUnique": {
+"chaos": [
+142577,
+3253003
+],
+"div": [
+118197,
+173382
+],
+"ex": [
+4011,
+1660142
+]
+},
+"Currency/CurrencyIncursionVaalIncubator": {
+"chaos": [
+1508,
+131
+],
+"div": [
+872,
+13
+],
+"ex": [
+1846,
+385
+]
+},
+"Currency/CurrencyIncursionWeaponOrArmourQualityHigh": {
+"chaos": [
+314060,
+749341
+],
+"div": [
+236172,
+39160
+],
+"ex": [
+21297,
+1105913
+]
+},
+"Currency/CurrencyJewelQualityAttack": {
+"chaos": [
+50877,
+299213
+],
+"div": [
+38246,
+17454
+],
+"ex": [
+7389,
+691932
+]
+},
+"Currency/CurrencyJewelQualityAttribute": {
+"chaos": [
+51284,
+25549
+],
+"div": [
+13958,
+551
+],
+"ex": [
+23979,
+147450
+]
+},
+"Currency/CurrencyJewelQualityCaster": {
+"chaos": [
+49176,
+140221
+],
+"div": [
+33846,
+7906
+],
+"ex": [
+9355,
+443082
+]
+},
+"Currency/CurrencyJewelQualityChaos": {
+"chaos": [
+33525,
+101418
+],
+"div": [
+16213,
+4098
+],
+"ex": [
+6972,
+346754
+]
+},
+"Currency/CurrencyJewelQualityCold": {
+"chaos": [
+65642,
+158625
+],
+"div": [
+33750,
+6502
+],
+"ex": [
+13921,
+554921
+]
+},
+"Currency/CurrencyJewelQualityDefences": {
+"chaos": [
+81852,
+81508
+],
+"div": [
+37307,
+2782
+],
+"ex": [
+24493,
+349909
+]
+},
+"Currency/CurrencyJewelQualityFire": {
+"chaos": [
+73586,
+203190
+],
+"div": [
+33576,
+7264
+],
+"ex": [
+13367,
+618182
+]
+},
+"Currency/CurrencyJewelQualityLife": {
+"chaos": [
+76279,
+47697
+],
+"div": [
+21182,
+1125
+],
+"ex": [
+28957,
+289336
+]
+},
+"Currency/CurrencyJewelQualityLightning": {
+"chaos": [
+67290,
+153931
+],
+"div": [
+30193,
+5498
+],
+"ex": [
+14425,
+527668
+]
+},
+"Currency/CurrencyJewelQualityMana": {
+"chaos": [
+70209,
+43930
+],
+"div": [
+20369,
+980
+],
+"ex": [
+29942,
+297842
+]
+},
+"Currency/CurrencyJewelQualityMinion": {
+"chaos": [
+47113,
+1533858
+],
+"div": [
+65735,
+148725
+],
+"ex": [
+3006,
+1437157
+]
+},
+"Currency/CurrencyJewelQualityPhysical": {
+"chaos": [
+26810,
+17425
+],
+"div": [
+8707,
+503
+],
+"ex": [
+13174,
+139771
+]
+},
+"Currency/CurrencyJewelQualitySpeed": {
+"chaos": [
+17952,
+38633
+],
+"div": [
+8084,
+1332
+],
+"ex": [
+5495,
+86527
+]
+},
+"Currency/CurrencyJewelleryQualityAttack": {
+"chaos": [
+655260,
+3406337
+],
+"div": [
+727552,
+250980
+],
+"ex": [
+70471,
+6629102
+]
+},
+"Currency/CurrencyJewelleryQualityAttribute": {
+"chaos": [
+1054484,
+541053
+],
+"div": [
+614431,
+22259
+],
+"ex": [
+226087,
+2218876
+]
+},
+"Currency/CurrencyJewelleryQualityCaster": {
+"chaos": [
+664100,
+1695205
+],
+"div": [
+592485,
+101582
+],
+"ex": [
+91250,
+4158645
+]
+},
+"Currency/CurrencyJewelleryQualityChaos": {
+"chaos": [
+453083,
+214867
+],
+"div": [
+231308,
+8623
+],
+"ex": [
+119421,
+1272516
+]
+},
+"Currency/CurrencyJewelleryQualityCold": {
+"chaos": [
+952422,
+869715
+],
+"div": [
+600201,
+38658
+],
+"ex": [
+167482,
+2945349
+]
+},
+"Currency/CurrencyJewelleryQualityDefences": {
+"chaos": [
+868113,
+198989
+],
+"div": [
+311159,
+4849
+],
+"ex": [
+246042,
+1243568
+]
+},
+"Currency/CurrencyJewelleryQualityFire": {
+"chaos": [
+1004108,
+1462304
+],
+"div": [
+636046,
+60804
+],
+"ex": [
+150018,
+3854777
+]
+},
+"Currency/CurrencyJewelleryQualityLife": {
+"chaos": [
+1480883,
+2460940
+],
+"div": [
+1050987,
+115805
+],
+"ex": [
+200740,
+5691766
+]
+},
+"Currency/CurrencyJewelleryQualityLightning": {
+"chaos": [
+956110,
+951404
+],
+"div": [
+599652,
+41334
+],
+"ex": [
+170891,
+3138268
+]
+},
+"Currency/CurrencyJewelleryQualityMana": {
+"chaos": [
+1292399,
+693144
+],
+"div": [
+914016,
+34774
+],
+"ex": [
+250284,
+2539007
+]
+},
+"Currency/CurrencyJewelleryQualityMinion": {
+"chaos": [
+586554,
+384129
+],
+"div": [
+376960,
+17697
+],
+"ex": [
+130048,
+1594167
+]
+},
+"Currency/CurrencyJewelleryQualityPhysical": {
+"chaos": [
+558325,
+162673
+],
+"div": [
+357385,
+8669
+],
+"ex": [
+161875,
+1024863
+]
+},
+"Currency/CurrencyJewelleryQualitySpeed": {
+"chaos": [
+303995,
+187738
+],
+"div": [
+228097,
+12354
+],
+"ex": [
+71596,
+839033
+]
+},
+"Currency/CurrencyLesserEssenceAlly": {
+"chaos": [
+27,
+23
+],
+"div": [
+1,
+1
+],
+"ex": [
+322,
+810
+]
+},
+"Currency/CurrencyLesserEssenceAttack": {
+"chaos": [
+28,
+26
+],
+"div": [
+23,
+2323
+],
+"ex": [
+198,
+366
+]
+},
+"Currency/CurrencyLesserEssenceAttribute": {
+"chaos": [
+22,
+13
+],
+"div": [
+5,
+2
+],
+"ex": [
+249,
+989
+]
+},
+"Currency/CurrencyLesserEssenceCaster": {
+"chaos": [
+38,
+31
+],
+"div": [
+4,
+2
+],
+"ex": [
+597,
+1114
+]
+},
+"Currency/CurrencyLesserEssenceChaos": {
+"chaos": [
+25,
+92
+],
+"ex": [
+37,
+333
+]
+},
+"Currency/CurrencyLesserEssenceCold": {
+"chaos": [
+20,
+15
+],
+"ex": [
+272,
+300
+]
+},
+"Currency/CurrencyLesserEssenceColdResist": {
+"chaos": [
+18,
+14
+],
+"div": [
+20,
+15
+],
+"ex": [
+369,
+515
+]
+},
+"Currency/CurrencyLesserEssenceCritical": {
+"chaos": [
+22,
+84
+],
+"div": [
+14,
+7
+],
+"ex": [
+264,
+1423
+]
+},
+"Currency/CurrencyLesserEssenceDefences": {
+"chaos": [
+141,
+74
+],
+"div": [
+16,
+4
+],
+"ex": [
+1246,
+1193
+]
+},
+"Currency/CurrencyLesserEssenceFire": {
+"chaos": [
+9,
+6
+],
+"ex": [
+248,
+267
+]
+},
+"Currency/CurrencyLesserEssenceFireResist": {
+"chaos": [
+94,
+30
+],
+"ex": [
+990,
+734
+]
+},
+"Currency/CurrencyLesserEssenceLife": {
+"chaos": [
+127,
+74
+],
+"div": [
+20,
+8
+],
+"ex": [
+3551,
+7614
+]
+},
+"Currency/CurrencyLesserEssenceLightning": {
+"chaos": [
+36,
+32
+],
+"ex": [
+285,
+596
+]
+},
+"Currency/CurrencyLesserEssenceLightningResist": {
+"chaos": [
+104,
+106
+],
+"ex": [
+410,
+1266
+]
+},
+"Currency/CurrencyLesserEssenceMana": {
+"chaos": [
+92,
+45
+],
+"div": [
+8,
+2
+],
+"ex": [
+289,
+135
+]
+},
+"Currency/CurrencyLesserEssencePhysical": {
+"chaos": [
+2242,
+3731
+],
+"div": [
+135,
+27
+],
+"ex": [
+3365,
+52946
+]
+},
+"Currency/CurrencyLesserEssenceRarity": {
+"chaos": [
+193,
+385
+],
+"div": [
+7,
+11
+],
+"ex": [
+621,
+7177
+]
+},
+"Currency/CurrencyLesserEssenceSpeed": {
+"chaos": [
+148,
+350
+],
+"div": [
+9,
+14
+],
+"ex": [
+898,
+10010
+]
+},
+"Currency/CurrencyLesserEssenceSpeedCaster": {
+"chaos": [
+76,
+184
+],
+"div": [
+1,
+1
+],
+"ex": [
+210,
+1103
+]
+},
+"Currency/CurrencyMagicQuality": {
+"chaos": [
+1063865,
+92694
+],
+"div": [
+543283,
+4626
+],
+"ex": [
+719861,
+1089889
+]
+},
+"Currency/CurrencyModValues": {
+"chaos": [
+33987662,
+544551357
+],
+"ex": [
+1041155,
+361738301
+]
+},
+"Currency/CurrencyPerfectEssenceAlly": {
+"chaos": [
+24709,
+27390
+],
+"div": [
+2968,
+488
+],
+"ex": [
+28635,
+363826
+]
+},
+"Currency/CurrencyPerfectEssenceAttack": {
+"chaos": [
+134533,
+227444
+],
+"div": [
+41118,
+5479
+],
+"ex": [
+67803,
+1971248
+]
+},
+"Currency/CurrencyPerfectEssenceAttribute": {
+"chaos": [
+54020,
+22139
+],
+"div": [
+25215,
+979
+],
+"ex": [
+62790,
+269966
+]
+},
+"Currency/CurrencyPerfectEssenceCaster": {
+"chaos": [
+6098,
+1801
+],
+"div": [
+1967,
+63
+],
+"ex": [
+14174,
+15187
+]
+},
+"Currency/CurrencyPerfectEssenceChaos": {
+"chaos": [
+976,
+383
+],
+"div": [
+154,
+10
+],
+"ex": [
+2698,
+3009
+]
+},
+"Currency/CurrencyPerfectEssenceCold": {
+"chaos": [
+10089,
+4792
+],
+"div": [
+1195,
+110
+],
+"ex": [
+27811,
+108655
+]
+},
+"Currency/CurrencyPerfectEssenceColdResist": {
+"chaos": [
+2100,
+506
+],
+"div": [
+467,
+26
+],
+"ex": [
+6078,
+4850
+]
+},
+"Currency/CurrencyPerfectEssenceCritical": {
+"chaos": [
+5320,
+2067
+],
+"div": [
+1295,
+87
+],
+"ex": [
+12543,
+29231
+]
+},
+"Currency/CurrencyPerfectEssenceDefences": {
+"chaos": [
+87355,
+45786
+],
+"div": [
+54542,
+2543
+],
+"ex": [
+95822,
+688676
+]
+},
+"Currency/CurrencyPerfectEssenceFire": {
+"chaos": [
+10592,
+5657
+],
+"div": [
+2053,
+196
+],
+"ex": [
+26264,
+103184
+]
+},
+"Currency/CurrencyPerfectEssenceFireResist": {
+"chaos": [
+1019,
+179
+],
+"div": [
+91,
+8
+],
+"ex": [
+2536,
+1559
+]
+},
+"Currency/CurrencyPerfectEssenceLife": {
+"chaos": [
+4394,
+828
+],
+"div": [
+1376,
+64
+],
+"ex": [
+10869,
+7693
+]
+},
+"Currency/CurrencyPerfectEssenceLightning": {
+"chaos": [
+11783,
+7359
+],
+"div": [
+3759,
+228
+],
+"ex": [
+28591,
+131036
+]
+},
+"Currency/CurrencyPerfectEssenceLightningResist": {
+"chaos": [
+22372,
+16493
+],
+"div": [
+9597,
+699
+],
+"ex": [
+40578,
+282495
+]
+},
+"Currency/CurrencyPerfectEssenceMana": {
+"chaos": [
+42315,
+20095
+],
+"div": [
+14209,
+690
+],
+"ex": [
+59760,
+249851
+]
+},
+"Currency/CurrencyPerfectEssencePhysical": {
+"chaos": [
+27681,
+11758
+],
+"div": [
+16096,
+742
+],
+"ex": [
+48411,
+228693
+]
+},
+"Currency/CurrencyPerfectEssenceRarity": {
+"chaos": [
+26552,
+23338
+],
+"div": [
+15691,
+1208
+],
+"ex": [
+26119,
+290739
+]
+},
+"Currency/CurrencyPerfectEssenceSpeed": {
+"chaos": [
+47132,
+74622
+],
+"div": [
+20450,
+2449
+],
+"ex": [
+37490,
+820997
+]
+},
+"Currency/CurrencyPerfectEssenceSpeedCaster": {
+"chaos": [
+1776,
+1073
+],
+"div": [
+430,
+33
+],
+"ex": [
+8515,
+10666
+]
+},
+"Currency/CurrencyRemoveMod": {
+"chaos": [
+2909997,
+21043957
+],
+"div": [
+4838237,
+2260222
+],
+"ex": [
+205882,
+28552961
+]
+},
+"Currency/CurrencyRerollRare": {
+"div": [
+544551357,
+33987662
+],
+"ex": [
+5472651,
+128749785
+]
+},
+"Currency/CurrencyRerollRare2": {
+"chaos": [
+2761546,
+8053573
+],
+"div": [
+2807980,
+534365
+],
+"ex": [
+275880,
+15759526
+]
+},
+"Currency/CurrencyRerollRare3": {
+"chaos": [
+318809,
+19254258
+],
+"div": [
+622976,
+2404527
+],
+"ex": [
+5293,
+5887548
+]
+},
+"Currency/CurrencyRerollRemnant": {
+"chaos": [
+1893438,
+1675731
+],
+"div": [
+2279182,
+125871
+],
+"ex": [
+161957,
+3995902
+]
+},
+"Currency/CurrencySetKalguuranSkillGemLevel13": {
+"chaos": [
+48,
+48
+],
+"div": [
+2,
+2
+],
+"ex": [
+173,
+853
+]
+},
+"Currency/CurrencySetKalguuranSkillGemLevel15": {
+"chaos": [
+89,
+89
+],
+"div": [
+4,
+4
+],
+"ex": [
+216,
+1611
+]
+},
+"Currency/CurrencySetKalguuranSkillGemLevel16": {
+"chaos": [
+87,
+68
+],
+"div": [
+6,
+2
+],
+"ex": [
+277,
+256
+]
+},
+"Currency/CurrencySetKalguuranSkillGemLevel17": {
+"chaos": [
+115,
+103
+],
+"ex": [
+349,
+511
+]
+},
+"Currency/CurrencySetKalguuranSkillGemLevel18": {
+"chaos": [
+383,
+316
+],
+"div": [
+50,
+17
+],
+"ex": [
+997,
+964
+]
+},
+"Currency/CurrencySetKalguuranSkillGemLevel19": {
+"chaos": [
+1089,
+990
+],
+"div": [
+127,
+13
+],
+"ex": [
+2507,
+4630
+]
+},
+"Currency/CurrencySetKalguuranSkillGemLevel20": {
+"chaos": [
+1661,
+7061
+],
+"div": [
+664,
+197
+],
+"ex": [
+2339,
+34111
+]
+},
+"Currency/CurrencyUpgradeInherentTo20": {
+"chaos": [
+2202,
+1162783
+],
+"div": [
+49756,
+1681720
+],
+"ex": [
+4,
+6061
+]
+},
+"Currency/CurrencyUpgradeMagicToRare": {
+"chaos": [
+3313571,
+135392
+],
+"div": [
+2220073,
+7560
+],
+"ex": [
+2024638,
+1331089
+]
+},
+"Currency/CurrencyUpgradeMagicToRare2": {
+"chaos": [
+697468,
+77075
+],
+"div": [
+472098,
+4973
+],
+"ex": [
+399290,
+819822
+]
+},
+"Currency/CurrencyUpgradeMagicToRare3": {
+"chaos": [
+603039,
+523381
+],
+"div": [
+465538,
+29240
+],
+"ex": [
+105962,
+2316788
+]
+},
+"Currency/CurrencyUpgradeMagicToRareShard": {
+"chaos": [
+252,
+26
+],
+"div": [
+58,
+5
+],
+"ex": [
+672,
+239
+]
+},
+"Currency/CurrencyUpgradeRandomly": {
+"chaos": [
+2078154,
+1337184
+],
+"div": [
+2051691,
+93843
+],
+"ex": [
+454640,
+6096713
+]
+},
+"Currency/CurrencyUpgradeRandomlyShard": {
+"chaos": [
+2489,
+407
+],
+"div": [
+185,
+9
+],
+"ex": [
+20664,
+28476
+]
+},
+"Currency/CurrencyUpgradeToMagic": {
+"chaos": [
+2875966,
+36739
+],
+"div": [
+2068131,
+1922
+],
+"ex": [
+2302902,
+263436
+]
+},
+"Currency/CurrencyUpgradeToMagic2": {
+"chaos": [
+1182050,
+19045
+],
+"div": [
+654969,
+1366
+],
+"ex": [
+1281316,
+246373
+]
+},
+"Currency/CurrencyUpgradeToMagic3": {
+"chaos": [
+1122372,
+712268
+],
+"div": [
+1077975,
+48783
+],
+"ex": [
+244609,
+2895741
+]
+},
+"Currency/CurrencyUpgradeToMagicShard": {
+"chaos": [
+91,
+23
+],
+"div": [
+38,
+4
+],
+"ex": [
+584,
+202
+]
+},
+"Currency/CurrencyUpgradeToRare": {
+"chaos": [
+8830446,
+457066
+],
+"div": [
+8157930,
+33018
+],
+"ex": [
+2680143,
+3428207
+]
+},
+"Currency/CurrencyVerisiumAlloy1": {
+"chaos": [
+75519,
+69780
+],
+"div": [
+36078,
+2742
+],
+"ex": [
+46410,
+657185
+]
+},
+"Currency/CurrencyVerisiumAlloy10": {
+"chaos": [
+35128,
+472299
+],
+"div": [
+7199,
+7104
+],
+"ex": [
+2271,
+599075
+]
+},
+"Currency/CurrencyVerisiumAlloy11": {
+"chaos": [
+38527,
+179692
+],
+"div": [
+7853,
+3004
+],
+"ex": [
+7945,
+618844
+]
+},
+"Currency/CurrencyVerisiumAlloy12": {
+"chaos": [
+4941,
+13196
+],
+"div": [
+454,
+138
+],
+"ex": [
+1410,
+51496
+]
+},
+"Currency/CurrencyVerisiumAlloy13": {
+"chaos": [
+4467,
+9719
+],
+"div": [
+209,
+35
+],
+"ex": [
+2405,
+67089
+]
+},
+"Currency/CurrencyVerisiumAlloy2": {
+"chaos": [
+4077,
+4669
+],
+"div": [
+1363,
+90
+],
+"ex": [
+5924,
+54004
+]
+},
+"Currency/CurrencyVerisiumAlloy3": {
+"chaos": [
+35788,
+52808
+],
+"div": [
+23044,
+2930
+],
+"ex": [
+24066,
+453081
+]
+},
+"Currency/CurrencyVerisiumAlloy4": {
+"chaos": [
+18308,
+13183
+],
+"div": [
+8334,
+510
+],
+"ex": [
+26568,
+196126
+]
+},
+"Currency/CurrencyVerisiumAlloy5": {
+"chaos": [
+47063,
+21943
+],
+"div": [
+13152,
+580
+],
+"ex": [
+48906,
+276002
+]
+},
+"Currency/CurrencyVerisiumAlloy6": {
+"chaos": [
+23203,
+15618
+],
+"div": [
+4312,
+415
+],
+"ex": [
+33703,
+225715
+]
+},
+"Currency/CurrencyVerisiumAlloy7": {
+"chaos": [
+88165,
+91721
+],
+"div": [
+30551,
+2844
+],
+"ex": [
+48151,
+721060
+]
+},
+"Currency/CurrencyVerisiumAlloy8": {
+"chaos": [
+25911,
+18072
+],
+"div": [
+6776,
+443
+],
+"ex": [
+25836,
+232705
+]
+},
+"Currency/CurrencyVerisiumAlloy9": {
+"chaos": [
+61212,
+192562
+],
+"div": [
+11290,
+2918
+],
+"ex": [
+18541,
+955558
+]
+},
+"Currency/CurrencyVerisiumMetal1": {
+"chaos": [
+399426883,
+418192
+],
+"div": [
+306132450,
+23864
+],
+"ex": [
+110111477,
+2475739
+]
+},
+"Currency/CurrencyVerisiumMetal2": {
+"chaos": [
+919856,
+72589
+],
+"div": [
+266286,
+1908
+],
+"ex": [
+376136,
+744713
+]
+},
+"Currency/CurrencyVerisiumMetalUnique1": {
+"chaos": [
+49351,
+1817
+],
+"div": [
+8444,
+89
+],
+"ex": [
+82804,
+17820
+]
+},
+"Currency/CurrencyVerisiumMetalUnique2": {
+"chaos": [
+39596,
+2763
+],
+"div": [
+5037,
+102
+],
+"ex": [
+46799,
+27862
+]
+},
+"Currency/CurrencyVerisiumMetalUnique3": {
+"chaos": [
+23858,
+6188
+],
+"div": [
+5609,
+182
+],
+"ex": [
+30283,
+64360
+]
+},
+"Currency/CurrencyVerisiumMetalUnique4": {
+"chaos": [
+47511,
+67593
+],
+"div": [
+5866,
+664
+],
+"ex": [
+17145,
+594420
+]
+},
+"Currency/CurrencyVerisiumOreUniqueEventidePetals": {
+"chaos": [
+825,
+876
+],
+"div": [
+130,
+39
+],
+"ex": [
+1973,
+7501
+]
+},
+"Currency/CurrencyVerisiumOreUniqueEyesOfTheRunefather": {
+"chaos": [
+324,
+284
+],
+"div": [
+66,
+13
+],
+"ex": [
+1735,
+4097
+]
+},
+"Currency/CurrencyVerisiumOreUniqueStolvarheim": {
+"chaos": [
+8432,
+22822
+],
+"div": [
+632,
+204
+],
+"ex": [
+4271,
+200743
+]
+},
+"Currency/CurrencyVerisiumOreUniqueTheUnleashed": {
+"chaos": [
+202,
+432
+],
+"div": [
+71,
+36
+],
+"ex": [
+557,
+3799
+]
+},
+"Currency/CurrencyWeaponQuality": {
+"chaos": [
+3643595,
+272008
+],
+"div": [
+2464982,
+15441
+],
+"ex": [
+2201980,
+2899988
+]
+},
+"Currency/Delirium/DeliriumPinnacleKey": {
+"chaos": [
+135860,
+7998756
+],
+"div": [
+191649,
+730291
+],
+"ex": [
+747,
+784203
+]
+},
+"Currency/DistilledEmotion1": {
+"chaos": [
+81125,
+3638
+],
+"div": [
+4151,
+71
+],
+"ex": [
+158530,
+43470
+]
+},
+"Currency/DistilledEmotion10": {
+"chaos": [
+71078,
+4409535
+],
+"div": [
+49813,
+207474
+],
+"ex": [
+1324,
+1826878
+]
+},
+"Currency/DistilledEmotion2": {
+"chaos": [
+69327,
+5542
+],
+"div": [
+5568,
+125
+],
+"ex": [
+96917,
+57254
+]
+},
+"Currency/DistilledEmotion3": {
+"chaos": [
+62810,
+5932
+],
+"div": [
+5825,
+139
+],
+"ex": [
+60967,
+87739
+]
+},
+"Currency/DistilledEmotion4": {
+"chaos": [
+85922,
+29918
+],
+"div": [
+13272,
+430
+],
+"ex": [
+72483,
+441039
+]
+},
+"Currency/DistilledEmotion5": {
+"chaos": [
+159986,
+31456
+],
+"div": [
+9699,
+255
+],
+"ex": [
+128951,
+536486
+]
+},
+"Currency/DistilledEmotion6": {
+"chaos": [
+158607,
+104415
+],
+"div": [
+15381,
+1016
+],
+"ex": [
+86578,
+1280455
+]
+},
+"Currency/DistilledEmotion7": {
+"chaos": [
+181068,
+377140
+],
+"div": [
+16622,
+2771
+],
+"ex": [
+40799,
+1606269
+]
+},
+"Currency/DistilledEmotion8": {
+"chaos": [
+164580,
+1086355
+],
+"div": [
+23243,
+10910
+],
+"ex": [
+21721,
+3032285
+]
+},
+"Currency/DistilledEmotion9": {
+"chaos": [
+98356,
+1946336
+],
+"div": [
+25343,
+33862
+],
+"ex": [
+4695,
+1872170
+]
+},
+"Currency/DistilledEmotionTimeLost1": {
+"chaos": [
+2516,
+356
+],
+"div": [
+788,
+10
+],
+"ex": [
+6278,
+3153
+]
+},
+"Currency/DistilledEmotionTimeLost10": {
+"chaos": [
+4684,
+12693
+],
+"div": [
+695,
+171
+],
+"ex": [
+2014,
+82334
+]
+},
+"Currency/DistilledEmotionTimeLost2": {
+"chaos": [
+1903,
+378
+],
+"div": [
+477,
+20
+],
+"ex": [
+3185,
+3279
+]
+},
+"Currency/DistilledEmotionTimeLost3": {
+"chaos": [
+1302,
+221
+],
+"div": [
+326,
+12
+],
+"ex": [
+3405,
+2173
+]
+},
+"Currency/DistilledEmotionTimeLost4": {
+"chaos": [
+2600,
+1057
+],
+"div": [
+98,
+34
+],
+"ex": [
+5181,
+12179
+]
+},
+"Currency/DistilledEmotionTimeLost5": {
+"chaos": [
+3557,
+1631
+],
+"div": [
+855,
+54
+],
+"ex": [
+8053,
+8073
+]
+},
+"Currency/DistilledEmotionTimeLost6": {
+"chaos": [
+2970,
+964
+],
+"div": [
+576,
+23
+],
+"ex": [
+5155,
+10826
+]
+},
+"Currency/DistilledEmotionTimeLost7": {
+"chaos": [
+4553,
+3675
+],
+"div": [
+495,
+104
+],
+"ex": [
+5611,
+41116
+]
+},
+"Currency/DistilledEmotionTimeLost8": {
+"chaos": [
+4443,
+4074
+],
+"div": [
+440,
+72
+],
+"ex": [
+4662,
+56238
+]
+},
+"Currency/DistilledEmotionTimeLost9": {
+"chaos": [
+9787,
+24678
+],
+"div": [
+932,
+246
+],
+"ex": [
+2384,
+95585
+]
+},
+"Currency/EndgameDistilledEmotion1": {
+"chaos": [
+54768,
+24658
+],
+"div": [
+6244,
+454
+],
+"ex": [
+39687,
+350304
+]
+},
+"Currency/EndgameDistilledEmotion2": {
+"chaos": [
+84644,
+4864359
+],
+"div": [
+66717,
+257489
+],
+"ex": [
+1253,
+1290352
+]
+},
+"Currency/EndgameDistilledEmotion3": {
+"chaos": [
+45610,
+102889
+],
+"div": [
+8495,
+1644
+],
+"ex": [
+9877,
+500296
+]
+},
+"Currency/EndgameDistilledEmotionTimeLost1": {
+"chaos": [
+9752,
+8060
+],
+"div": [
+2495,
+246
+],
+"ex": [
+7353,
+58095
+]
+},
+"Currency/EndgameDistilledEmotionTimeLost2": {
+"chaos": [
+3239,
+3797
+],
+"div": [
+516,
+48
+],
+"ex": [
+1844,
+21222
+]
+},
+"Currency/EndgameDistilledEmotionTimeLost3": {
+"chaos": [
+21933,
+772757
+],
+"div": [
+15207,
+38930
+],
+"ex": [
+503,
+263227
+]
+},
+"Currency/Expedition/ExpeditionPinnacleKey": {
+"chaos": [
+21851,
+63774
+],
+"div": [
+8410,
+1929
+],
+"ex": [
+4916,
+213164
+]
+},
+"Currency/Expedition/ExpeditionPinnacleKeyShard": {
+"chaos": [
+64601,
+137883
+],
+"div": [
+12797,
+2174
+],
+"ex": [
+23818,
+804924
+]
+},
+"Currency/OmenGambleNoGoldCost": {
+"chaos": [
+42394,
+2743
+],
+"div": [
+23740,
+166
+],
+"ex": [
+68392,
+29630
+]
+},
+"Currency/OmenOnAbyssAddPrefixes": {
+"chaos": [
+607200,
+2962260
+],
+"div": [
+334696,
+108626
+],
+"ex": [
+158126,
+14045786
+]
+},
+"Currency/OmenOnAbyssAddSuffixes": {
+"chaos": [
+605259,
+2767807
+],
+"div": [
+319221,
+97891
+],
+"ex": [
+165260,
+13497738
+]
+},
+"Currency/OmenOnAbyssGuarenteeLichTypeMod1": {
+"chaos": [
+42998,
+2483
+],
+"div": [
+8255,
+136
+],
+"ex": [
+42590,
+20264
+]
+},
+"Currency/OmenOnAbyssGuarenteeLichTypeMod2": {
+"chaos": [
+56093,
+8843
+],
+"div": [
+10219,
+340
+],
+"ex": [
+82584,
+58937
+]
+},
+"Currency/OmenOnAbyssGuarenteeLichTypeMod3": {
+"chaos": [
+43101,
+30213
+],
+"div": [
+12139,
+691
+],
+"ex": [
+37455,
+402460
+]
+},
+"Currency/OmenOnAbyssRerollOptions": {
+"chaos": [
+572723,
+25639628
+],
+"div": [
+638139,
+1824435
+],
+"ex": [
+17814,
+14982300
+]
+},
+"Currency/OmenOnAbyssVeilAllAndCorrupt": {
+"chaos": [
+143312,
+57769
+],
+"div": [
+52415,
+1837
+],
+"ex": [
+117581,
+819166
+]
+},
+"Currency/OmenOnAnnulRemoveAbyssMod": {
+"chaos": [
+104002,
+35747514
+],
+"div": [
+351970,
+7716982
+],
+"ex": [
+430,
+2698211
+]
+},
+"Currency/OmenOnAnnulRemovePrefixes": {
+"chaos": [
+104032,
+14536318
+],
+"div": [
+183488,
+1638841
+],
+"ex": [
+322,
+792203
+]
+},
+"Currency/OmenOnAnnulRemoveSuffixes": {
+"chaos": [
+104667,
+13333418
+],
+"div": [
+175209,
+1426941
+],
+"ex": [
+342,
+783462
+]
+},
+"Currency/OmenOnChanceAncientOrb": {
+"chaos": [
+269685,
+123130
+],
+"div": [
+133457,
+5017
+],
+"ex": [
+149686,
+1248818
+]
+},
+"Currency/OmenOnChanceNotDestroy": {
+"chaos": [
+16263,
+2441590
+],
+"div": [
+31099,
+309336
+],
+"ex": [
+45,
+102965
+]
+},
+"Currency/OmenOnChaosLowestLevelMod": {
+"chaos": [
+508054,
+52991068
+],
+"div": [
+1074430,
+7080335
+],
+"ex": [
+2428,
+4729674
+]
+},
+"Currency/OmenOnChaosMapItemRarity": {
+"chaos": [
+2,
+1142
+],
+"div": [
+34,
+2870
+]
+},
+"Currency/OmenOnChaosMapMonsterEffectiveness": {
+"chaos": [
+2,
+392
+],
+"div": [
+33,
+998
+]
+},
+"Currency/OmenOnChaosMapMonsterRarity": {
+"chaos": [
+1,
+321
+],
+"div": [
+21,
+795
+]
+},
+"Currency/OmenOnChaosMapPackSize": {
+"chaos": [
+1,
+351
+],
+"div": [
+5,
+245
+]
+},
+"Currency/OmenOnChaosPrefix": {
+"chaos": [
+105514,
+13309140
+],
+"div": [
+193409,
+1548609
+],
+"ex": [
+338,
+718219
+]
+},
+"Currency/OmenOnChaosSuffix": {
+"chaos": [
+103976,
+12019605
+],
+"div": [
+191357,
+1418837
+],
+"ex": [
+356,
+724861
+]
+},
+"Currency/OmenOnDeathPreventExpLoss": {
+"chaos": [
+821202,
+1572665
+],
+"div": [
+381102,
+45271
+],
+"ex": [
+201603,
+9030632
+]
+},
+"Currency/OmenOnDivineRerollImplicits": {
+"chaos": [
+156803,
+495153
+],
+"div": [
+61279,
+13685
+],
+"ex": [
+35227,
+1768151
+]
+},
+"Currency/OmenOnDivineSanctify": {
+"chaos": [
+45976,
+487646
+],
+"div": [
+20108,
+15461
+],
+"ex": [
+4934,
+910460
+]
+},
+"Currency/OmenOnExaltAddPrefixes": {
+"chaos": [
+497204,
+495313
+],
+"div": [
+301925,
+22147
+],
+"ex": [
+175791,
+3049801
+]
+},
+"Currency/OmenOnExaltAddSuffixes": {
+"chaos": [
+452039,
+226774
+],
+"div": [
+240731,
+9392
+],
+"ex": [
+187388,
+1803910
+]
+},
+"Currency/OmenOnExaltAddTwoMods": {
+"chaos": [
+781145,
+171996
+],
+"div": [
+345589,
+6105
+],
+"ex": [
+360094,
+1740147
+]
+},
+"Currency/OmenOnExaltConsumeQuality": {
+"chaos": [
+282378,
+592013
+],
+"div": [
+129917,
+19492
+],
+"ex": [
+80790,
+2597896
+]
+},
+"Currency/OmenOnLowLifeFullyHeal": {
+"chaos": [
+427813,
+113106
+],
+"div": [
+115480,
+2235
+],
+"ex": [
+288501,
+1737694
+]
+},
+"Currency/OmenOnLowLifeRecoverCharges": {
+"chaos": [
+39178,
+2821
+],
+"div": [
+11971,
+135
+],
+"ex": [
+61933,
+29651
+]
+},
+"Currency/OmenOnPerfectEssencePrefix": {
+"chaos": [
+239092,
+664333
+],
+"div": [
+108806,
+19626
+],
+"ex": [
+57089,
+2707076
+]
+},
+"Currency/OmenOnPerfectEssenceSuffix": {
+"chaos": [
+282856,
+1583673
+],
+"div": [
+132978,
+49673
+],
+"ex": [
+56715,
+5460478
+]
+},
+"Currency/OmenRogueExileSummonsPartyMember": {
+"chaos": [
+510,
+3958
+],
+"div": [
+129,
+103
+],
+"ex": [
+36,
+4196
+]
+},
+"Currency/OmenSellVendorRandomise": {
+"chaos": [
+744652,
+282216
+],
+"div": [
+1020639,
+28601
+],
+"ex": [
+288179,
+2088899
+]
+},
+"Currency/OmenShrineAdditionalEffect": {
+"chaos": [
+327,
+1670
+],
+"div": [
+104,
+92
+],
+"ex": [
+21,
+624
+]
+},
+"Currency/OmenStrongboxOpenableAgain": {
+"chaos": [
+128,
+39716
+],
+"div": [
+1263,
+33687
+]
+},
+"Currency/OmenTormentedMonsterReleased": {
+"chaos": [
+51,
+27882
+],
+"div": [
+1499,
+76214
+]
+},
+"Currency/Ritual/RitualPinnacleKey": {
+"chaos": [
+202237,
+11483444
+],
+"div": [
+181921,
+661947
+],
+"ex": [
+1152,
+1389909
+]
+},
+"Currency/StrongboxKey": {
+"chaos": [
+189054,
+716618
+],
+"div": [
+113177,
+30317
+],
+"ex": [
+23489,
+1586142
+]
+},
+"Expedition/Expedition2Logbook": {
+"chaos": [
+555294,
+407168
+],
+"div": [
+186586,
+10536
+],
+"ex": [
+158222,
+4131851
+]
+},
+"Expedition/Expedition2LogbookMedved": {
+"chaos": [
+158586,
+1342925
+],
+"div": [
+31513,
+23080
+],
+"ex": [
+27042,
+4822519
+]
+},
+"Expedition/Expedition2LogbookOlroth": {
+"chaos": [
+133989,
+1399184
+],
+"div": [
+23169,
+16857
+],
+"ex": [
+13280,
+2191485
+]
+},
+"Expedition/Expedition2LogbookUhtred": {
+"chaos": [
+167377,
+1789348
+],
+"div": [
+40890,
+29976
+],
+"ex": [
+13609,
+2379355
+]
+},
+"Expedition/Expedition2LogbookVorana": {
+"chaos": [
+57812,
+77560
+],
+"div": [
+9429,
+999
+],
+"ex": [
+23597,
+419567
+]
+},
+"Gem/SupportGemAmanamusTithe": {
+"chaos": [
+14654,
+391884
+],
+"div": [
+8310,
+16011
+],
+"ex": [
+903,
+407760
+]
+},
+"Gem/SupportGemAmmoConservationFour": {
+"chaos": [
+156,
+85
+],
+"div": [
+74,
+4
+],
+"ex": [
+1160,
+1131
+]
+},
+"Gem/SupportGemArakaalisLust": {
+"chaos": [
+1316,
+1224
+],
+"div": [
+166,
+23
+],
+"ex": [
+3855,
+7719
+]
+},
+"Gem/SupportGemArbitersIgnition": {
+"chaos": [
+12541,
+198234
+],
+"div": [
+4406,
+6155
+],
+"ex": [
+465,
+145138
+]
+},
+"Gem/SupportGemArbitersReach": {
+"chaos": [
+2840,
+9996
+],
+"div": [
+95,
+66
+],
+"ex": [
+1130,
+73027
+]
+},
+"Gem/SupportGemAtzirisAllure": {
+"chaos": [
+2285,
+9755
+],
+"div": [
+121,
+63
+],
+"ex": [
+969,
+68765
+]
+},
+"Gem/SupportGemAtzirisCommunion": {
+"chaos": [
+42,
+153448
+],
+"div": [
+16333,
+4409144
+],
+"ex": [
+1,
+15000
+]
+},
+"Gem/SupportGemAtzirisImpatience": {
+"chaos": [
+1419,
+1502
+],
+"div": [
+291,
+36
+],
+"ex": [
+3705,
+18383
+]
+},
+"Gem/SupportGemBreachlordsAmalgam": {
+"chaos": [
+3581,
+24868
+],
+"div": [
+531,
+502
+],
+"ex": [
+534,
+73620
+]
+},
+"Gem/SupportGemBreachlordsRift": {
+"chaos": [
+2195,
+111365
+],
+"div": [
+1730,
+6399
+],
+"ex": [
+28,
+19225
+]
+},
+"Gem/SupportGemCombatReload": {
+"chaos": [
+897,
+877
+],
+"div": [
+266,
+16
+],
+"ex": [
+2465,
+4784
+]
+},
+"Gem/SupportGemDaressosPassion": {
+"chaos": [
+7695,
+7563
+],
+"div": [
+1096,
+121
+],
+"ex": [
+25411,
+131338
+]
+},
+"Gem/SupportGemDarktonguesReproach": {
+"chaos": [
+292,
+296
+],
+"div": [
+50,
+10
+],
+"ex": [
+746,
+4876
+]
+},
+"Gem/SupportGemDiallasDesire": {
+"chaos": [
+74,
+164495
+],
+"div": [
+13657,
+2121238
+],
+"ex": [
+1,
+30000
+]
+},
+"Gem/SupportGemDoedresUndoing": {
+"chaos": [
+22058,
+66377
+],
+"div": [
+1551,
+599
+],
+"ex": [
+8903,
+533618
+]
+},
+"Gem/SupportGemEshsProwess": {
+"chaos": [
+8030,
+100791
+],
+"div": [
+1731,
+2125
+],
+"ex": [
+731,
+172254
+]
+},
+"Gem/SupportGemEshsRadiance": {
+"chaos": [
+934,
+181879
+],
+"div": [
+9652,
+122713
+],
+"ex": [
+4,
+6962
+]
+},
+"Gem/SupportGemFlamepierce": {
+"chaos": [
+248,
+183
+],
+"div": [
+171,
+17
+],
+"ex": [
+825,
+853
+]
+},
+"Gem/SupportGemFlukeTwo": {
+"chaos": [
+2321,
+6505
+],
+"div": [
+92,
+30
+],
+"ex": [
+1106,
+44194
+]
+},
+"Gem/SupportGemFreezefork": {
+"chaos": [
+369,
+353
+],
+"div": [
+95,
+20
+],
+"ex": [
+583,
+2144
+]
+},
+"Gem/SupportGemGarukhansResolve": {
+"chaos": [
+1820,
+17109
+],
+"div": [
+788,
+530
+],
+"ex": [
+339,
+42903
+]
+},
+"Gem/SupportGemGreatwood": {
+"chaos": [
+86,
+83
+],
+"div": [
+9,
+1
+],
+"ex": [
+182,
+179
+]
+},
+"Gem/SupportGemGuatelitzi": {
+"chaos": [
+64,
+63
+],
+"ex": [
+221,
+170
+]
+},
+"Gem/SupportGemHardyTotemsThree": {
+"chaos": [
+492,
+474
+],
+"div": [
+105,
+11
+],
+"ex": [
+1161,
+3073
+]
+},
+"Gem/SupportGemHayoxisFulmination": {
+"chaos": [
+1716,
+4399
+],
+"div": [
+76,
+39
+],
+"ex": [
+1286,
+43874
+]
+},
+"Gem/SupportGemHelbrymsHide": {
+"chaos": [
+422,
+386
+],
+"div": [
+27,
+6
+],
+"ex": [
+869,
+814
+]
+},
+"Gem/SupportGemHerDeclaration": {
+"chaos": [
+25,
+59689
+],
+"div": [
+7353,
+1266508
+],
+"ex": [
+2,
+13999
+]
+},
+"Gem/SupportGemKalisasCrescendo": {
+"chaos": [
+2745,
+3508
+],
+"div": [
+491,
+97
+],
+"ex": [
+4311,
+53393
+]
+},
+"Gem/SupportGemKaomsMadness": {
+"chaos": [
+11594,
+34072
+],
+"div": [
+583,
+286
+],
+"ex": [
+6547,
+272196
+]
+},
+"Gem/SupportGemKhatalsRejuvenation": {
+"chaos": [
+704,
+523930
+],
+"div": [
+26422,
+1306075
+],
+"ex": [
+6,
+35527
+]
+},
+"Gem/SupportGemKulemaksDominion": {
+"chaos": [
+74,
+72
+],
+"ex": [
+142,
+202
+]
+},
+"Gem/SupportGemKurgalsLeash": {
+"chaos": [
+466,
+363
+],
+"div": [
+489,
+60
+],
+"ex": [
+2075,
+3447
+]
+},
+"Gem/SupportGemLundarasGale": {
+"chaos": [
+9094,
+667503
+],
+"div": [
+11596,
+60520
+],
+"ex": [
+67,
+48321
+]
+},
+"Gem/SupportGemMedvedsFelling": {
+"chaos": [
+17448,
+1172978
+],
+"div": [
+21302,
+95248
+],
+"ex": [
+179,
+253349
+]
+},
+"Gem/SupportGemMeginordsPride": {
+"chaos": [
+4011,
+10432
+],
+"div": [
+240,
+171
+],
+"ex": [
+1994,
+87270
+]
+},
+"Gem/SupportGemMorganasTempest": {
+"chaos": [
+3155,
+4386
+],
+"div": [
+310,
+110
+],
+"ex": [
+6667,
+53743
+]
+},
+"Gem/SupportGemMorrigansInsight": {
+"chaos": [
+8041,
+423238
+],
+"div": [
+7037,
+30555
+],
+"ex": [
+150,
+132758
+]
+},
+"Gem/SupportGemPietysMercy": {
+"chaos": [
+22112,
+40545
+],
+"div": [
+1483,
+425
+],
+"ex": [
+21851,
+522494
+]
+},
+"Gem/SupportGemPrototypeSeventeen": {
+"chaos": [
+3844,
+21337
+],
+"div": [
+785,
+1001
+],
+"ex": [
+971,
+84160
+]
+},
+"Gem/SupportGemRakiatasFlow": {
+"chaos": [
+1036,
+458583
+],
+"div": [
+26151,
+777939
+],
+"ex": [
+4,
+24654
+]
+},
+"Gem/SupportGemRigwaldsFerocity": {
+"chaos": [
+88,
+147191
+],
+"div": [
+14123,
+1720632
+],
+"ex": [
+1,
+13338
+]
+},
+"Gem/SupportGemRomirasRequital": {
+"chaos": [
+4969,
+4620
+],
+"div": [
+869,
+60
+],
+"ex": [
+24018,
+85782
+]
+},
+"Gem/SupportGemSeraphsHeart": {
+"chaos": [
+256,
+75701
+],
+"div": [
+3957,
+82458
+]
+},
+"Gem/SupportGemStyrnsFerocity": {
+"chaos": [
+2909,
+10856
+],
+"div": [
+207,
+154
+],
+"ex": [
+1105,
+78821
+]
+},
+"Gem/SupportGemStyrnsMountain": {
+"chaos": [
+904,
+4704
+],
+"div": [
+116,
+116
+],
+"ex": [
+1734,
+24470
+]
+},
+"Gem/SupportGemTacatisIre": {
+"chaos": [
+1415,
+1012
+],
+"div": [
+435,
+41
+],
+"ex": [
+4304,
+7240
+]
+},
+"Gem/SupportGemTangmazusThurible": {
+"chaos": [
+889,
+1491
+],
+"div": [
+98,
+62
+],
+"ex": [
+1899,
+19376
+]
+},
+"Gem/SupportGemTasaliosRhythm": {
+"chaos": [
+764,
+742
+],
+"div": [
+126,
+22
+],
+"ex": [
+2180,
+10627
+]
+},
+"Gem/SupportGemTecrodsRevenge": {
+"chaos": [
+7562,
+19316
+],
+"div": [
+332,
+101
+],
+"ex": [
+3952,
+216458
+]
+},
+"Gem/SupportGemTrickstersShard": {
+"chaos": [
+3033,
+11533
+],
+"div": [
+224,
+116
+],
+"ex": [
+3029,
+96685
+]
+},
+"Gem/SupportGemTulsAvalanche": {
+"chaos": [
+87,
+137
+],
+"div": [
+3,
+1
+],
+"ex": [
+169,
+722
+]
+},
+"Gem/SupportGemTulsStillness": {
+"chaos": [
+205,
+167144
+],
+"div": [
+9427,
+515853
+]
+},
+"Gem/SupportGemUhtredsAugury": {
+"chaos": [
+593,
+239660
+],
+"div": [
+12862,
+348100
+],
+"ex": [
+1,
+3538
+]
+},
+"Gem/SupportGemUhtredsConstellation": {
+"chaos": [
+18073,
+64859
+],
+"div": [
+954,
+323
+],
+"ex": [
+5630,
+387255
+]
+},
+"Gem/SupportGemUhtredsExodus": {
+"chaos": [
+39,
+48829
+],
+"div": [
+3322,
+302752
+],
+"ex": [
+2,
+10113
+]
+},
+"Gem/SupportGemUhtredsOmen": {
+"chaos": [
+2818,
+578599
+],
+"div": [
+20643,
+280188
+],
+"ex": [
+9,
+21913
+]
+},
+"Gem/SupportGemUhtredsRite": {
+"chaos": [
+20049,
+97674
+],
+"div": [
+1127,
+699
+],
+"ex": [
+5275,
+503497
+]
+},
+"Gem/SupportGemUulNetolsEmbrace": {
+"chaos": [
+15,
+56817
+],
+"div": [
+8423,
+2006654
+]
+},
+"Gem/SupportGemVarashtasBlessing": {
+"chaos": [
+42,
+41
+],
+"div": [
+44,
+7
+],
+"ex": [
+143,
+137
+]
+},
+"Gem/SupportGemVoranasSiege": {
+"chaos": [
+3101,
+1488182
+],
+"div": [
+78567,
+2462978
+],
+"ex": [
+19,
+93025
+]
+},
+"Gem/SupportGemVruunsAftermath": {
+"chaos": [
+108,
+32
+],
+"div": [
+9,
+1
+],
+"ex": [
+377,
+209
+]
+},
+"Gem/SupportGemVruunsInevitability": {
+"chaos": [
+291,
+267
+],
+"div": [
+11,
+2
+],
+"ex": [
+594,
+517
+]
+},
+"Gem/SupportGemWildshardsThree": {
+"chaos": [
+21595,
+93659
+],
+"div": [
+1484,
+678
+],
+"ex": [
+6924,
+518885
+]
+},
+"Gem/SupportGemXibaquasRending": {
+"chaos": [
+3826,
+11703
+],
+"div": [
+327,
+82
+],
+"ex": [
+3520,
+87463
+]
+},
+"Gem/SupportGemXophsPyre": {
+"chaos": [
+563,
+230141
+],
+"div": [
+10163,
+272750
+],
+"ex": [
+4,
+10111
+]
+},
+"Gem/SupportGemZarokhsRefrain": {
+"chaos": [
+1830,
+4300
+],
+"div": [
+167,
+78
+],
+"ex": [
+2130,
+39650
+]
+},
+"Gem/SupportGemZerphisLegacy": {
+"chaos": [
+24908,
+1482736
+],
+"div": [
+31522,
+129061
+],
+"ex": [
+306,
+401807
+]
+},
+"Gems/ReservationGemUncut10": {
+"chaos": [
+4053,
+3856
+],
+"div": [
+2051,
+156
+],
+"ex": [
+14967,
+87719
+]
+},
+"Gems/ReservationGemUncut11": {
+"chaos": [
+2620,
+4044
+],
+"div": [
+650,
+76
+],
+"ex": [
+5336,
+75619
+]
+},
+"Gems/ReservationGemUncut12": {
+"chaos": [
+5818,
+4579
+],
+"div": [
+1096,
+101
+],
+"ex": [
+20887,
+97603
+]
+},
+"Gems/ReservationGemUncut13": {
+"chaos": [
+7011,
+5881
+],
+"div": [
+733,
+155
+],
+"ex": [
+18420,
+132657
+]
+},
+"Gems/ReservationGemUncut14": {
+"chaos": [
+37850,
+144901
+],
+"div": [
+5263,
+1594
+],
+"ex": [
+20277,
+1213975
+]
+},
+"Gems/ReservationGemUncut15": {
+"chaos": [
+16793,
+66218
+],
+"div": [
+3486,
+1096
+],
+"ex": [
+10938,
+619940
+]
+},
+"Gems/ReservationGemUncut16": {
+"chaos": [
+19426,
+90421
+],
+"div": [
+4473,
+1666
+],
+"ex": [
+12577,
+810531
+]
+},
+"Gems/ReservationGemUncut17": {
+"chaos": [
+32300,
+30744
+],
+"div": [
+7920,
+789
+],
+"ex": [
+52157,
+529546
+]
+},
+"Gems/ReservationGemUncut18": {
+"chaos": [
+102063,
+80512
+],
+"div": [
+31680,
+2598
+],
+"ex": [
+128696,
+1371782
+]
+},
+"Gems/ReservationGemUncut19": {
+"chaos": [
+113775,
+301507
+],
+"div": [
+21252,
+4814
+],
+"ex": [
+53877,
+2262309
+]
+},
+"Gems/ReservationGemUncut20": {
+"chaos": [
+53351,
+3122187
+],
+"div": [
+50091,
+199474
+],
+"ex": [
+804,
+907051
+]
+},
+"Gems/ReservationGemUncut4": {
+"chaos": [
+5535,
+15418
+],
+"div": [
+1064,
+214
+],
+"ex": [
+5503,
+233858
+]
+},
+"Gems/ReservationGemUncut5": {
+"chaos": [
+1643,
+1779
+],
+"div": [
+592,
+61
+],
+"ex": [
+6535,
+54438
+]
+},
+"Gems/ReservationGemUncut6": {
+"chaos": [
+1991,
+1322
+],
+"div": [
+709,
+46
+],
+"ex": [
+7088,
+27809
+]
+},
+"Gems/ReservationGemUncut7": {
+"chaos": [
+2244,
+3005
+],
+"div": [
+454,
+87
+],
+"ex": [
+5665,
+72389
+]
+},
+"Gems/ReservationGemUncut8": {
+"chaos": [
+5528,
+107948
+],
+"div": [
+3554,
+4460
+],
+"ex": [
+1502,
+458605
+]
+},
+"Gems/ReservationGemUncut9": {
+"chaos": [
+4076,
+23925
+],
+"div": [
+778,
+409
+],
+"ex": [
+2385,
+212780
+]
+},
+"Gems/SkillGemUncut1": {
+"chaos": [
+12621,
+7411
+],
+"div": [
+1903,
+180
+],
+"ex": [
+16952,
+236035
+]
+},
+"Gems/SkillGemUncut10": {
+"chaos": [
+2203,
+1219
+],
+"div": [
+911,
+68
+],
+"ex": [
+9442,
+8773
+]
+},
+"Gems/SkillGemUncut11": {
+"chaos": [
+4750,
+3619
+],
+"div": [
+1568,
+111
+],
+"ex": [
+19056,
+67142
+]
+},
+"Gems/SkillGemUncut12": {
+"chaos": [
+3922,
+972
+],
+"div": [
+803,
+49
+],
+"ex": [
+15926,
+8418
+]
+},
+"Gems/SkillGemUncut13": {
+"chaos": [
+4842,
+1477
+],
+"div": [
+1111,
+70
+],
+"ex": [
+30345,
+20841
+]
+},
+"Gems/SkillGemUncut14": {
+"chaos": [
+10673,
+2350
+],
+"div": [
+2006,
+99
+],
+"ex": [
+46040,
+19217
+]
+},
+"Gems/SkillGemUncut15": {
+"chaos": [
+7831,
+3278
+],
+"div": [
+3082,
+169
+],
+"ex": [
+28396,
+17081
+]
+},
+"Gems/SkillGemUncut16": {
+"chaos": [
+12613,
+4039
+],
+"div": [
+3736,
+230
+],
+"ex": [
+43086,
+47300
+]
+},
+"Gems/SkillGemUncut17": {
+"chaos": [
+37497,
+3698
+],
+"div": [
+5223,
+164
+],
+"ex": [
+95495,
+19515
+]
+},
+"Gems/SkillGemUncut18": {
+"chaos": [
+103255,
+9544
+],
+"div": [
+20249,
+269
+],
+"ex": [
+274969,
+36955
+]
+},
+"Gems/SkillGemUncut19": {
+"chaos": [
+152903,
+117378
+],
+"div": [
+41331,
+2808
+],
+"ex": [
+155209,
+1582630
+]
+},
+"Gems/SkillGemUncut2": {
+"chaos": [
+1257,
+1073
+],
+"div": [
+436,
+32
+],
+"ex": [
+8135,
+16827
+]
+},
+"Gems/SkillGemUncut20": {
+"chaos": [
+129382,
+7477223
+],
+"div": [
+119149,
+459877
+],
+"ex": [
+2590,
+2795150
+]
+},
+"Gems/SkillGemUncut3": {
+"chaos": [
+1718,
+1151
+],
+"div": [
+592,
+41
+],
+"ex": [
+8099,
+10763
+]
+},
+"Gems/SkillGemUncut4": {
+"chaos": [
+912,
+776
+],
+"div": [
+407,
+23
+],
+"ex": [
+4997,
+5808
+]
+},
+"Gems/SkillGemUncut5": {
+"chaos": [
+3229,
+2628
+],
+"div": [
+842,
+67
+],
+"ex": [
+15585,
+71339
+]
+},
+"Gems/SkillGemUncut6": {
+"chaos": [
+1496,
+444
+],
+"div": [
+629,
+24
+],
+"ex": [
+7808,
+5705
+]
+},
+"Gems/SkillGemUncut7": {
+"chaos": [
+8892,
+7737
+],
+"div": [
+2075,
+164
+],
+"ex": [
+18594,
+203317
+]
+},
+"Gems/SkillGemUncut8": {
+"chaos": [
+3804,
+1820
+],
+"div": [
+1169,
+85
+],
+"ex": [
+13039,
+62378
+]
+},
+"Gems/SkillGemUncut9": {
+"chaos": [
+2878,
+1479
+],
+"div": [
+791,
+57
+],
+"ex": [
+13981,
+12997
+]
+},
+"Gems/SupportGemAhnsCitadel": {
+"chaos": [
+2327,
+3120
+],
+"div": [
+137,
+22
+],
+"ex": [
+4723,
+56462
+]
+},
+"Gems/SupportGemAilithLineage": {
+"chaos": [
+2193,
+3648
+],
+"div": [
+304,
+46
+],
+"ex": [
+7121,
+61943
+]
+},
+"Gems/SupportGemAtaluiBloodletting": {
+"chaos": [
+1539,
+909476
+],
+"div": [
+42262,
+1628361
+],
+"ex": [
+14,
+86795
+]
+},
+"Gems/SupportGemBhatairsVengeance": {
+"chaos": [
+2412,
+1957
+],
+"div": [
+498,
+54
+],
+"ex": [
+6413,
+14764
+]
+},
+"Gems/SupportGemCorruptingCryThree": {
+"chaos": [
+1442,
+1362
+],
+"div": [
+280,
+54
+],
+"ex": [
+4215,
+34578
+]
+},
+"Gems/SupportGemEinharsBeastrite": {
+"chaos": [
+625,
+698
+],
+"div": [
+49,
+22
+],
+"ex": [
+1500,
+9797
+]
+},
+"Gems/SupportGemEonyrsThunder": {
+"chaos": [
+1858,
+1744
+],
+"div": [
+135,
+17
+],
+"ex": [
+3352,
+36374
+]
+},
+"Gems/SupportGemGreatwolfsBane": {
+"chaos": [
+3892,
+35606
+],
+"div": [
+604,
+628
+],
+"ex": [
+395,
+75480
+]
+},
+"Gems/SupportGemHyrrisDraw": {
+"chaos": [
+3904,
+596279
+],
+"div": [
+11197,
+119915
+],
+"ex": [
+11,
+20653
+]
+},
+"Gems/SupportGemLineageViridisLead": {
+"chaos": [
+87,
+124
+],
+"div": [
+40,
+9
+],
+"ex": [
+142,
+504
+]
+},
+"Gems/SupportGemNgamahusFire": {
+"chaos": [
+289,
+394
+],
+"div": [
+52,
+27
+],
+"ex": [
+783,
+3445
+]
+},
+"Gems/SupportGemOisinsOath": {
+"chaos": [
+2808,
+2782
+],
+"div": [
+336,
+108
+],
+"ex": [
+9100,
+32902
+]
+},
+"Gems/SupportGemOlrothsHubris": {
+"chaos": [
+413,
+1257
+],
+"div": [
+53,
+11
+],
+"ex": [
+732,
+9116
+]
+},
+"Gems/SupportGemSevirasDevotion": {
+"chaos": [
+8021,
+113419
+],
+"div": [
+4309,
+5393
+],
+"ex": [
+536,
+176984
+]
+},
+"Gems/SupportGemSevirasMalice": {
+"chaos": [
+271,
+546
+],
+"div": [
+47,
+21
+],
+"ex": [
+571,
+4983
+]
+},
+"Gems/SupportGemSilasHunger": {
+"chaos": [
+37,
+84604
+],
+"div": [
+5753,
+1014245
+]
+},
+"Gems/SupportGemSoleraisSpite": {
+"chaos": [
+372,
+741
+],
+"div": [
+31,
+7
+],
+"ex": [
+538,
+4673
+]
+},
+"Gems/SupportGemUncut1": {
+"chaos": [
+4307,
+373
+],
+"div": [
+956,
+25
+],
+"ex": [
+38605,
+8316
+]
+},
+"Gems/SupportGemUncut2": {
+"chaos": [
+6336,
+502
+],
+"div": [
+968,
+19
+],
+"ex": [
+37885,
+28749
+]
+},
+"Gems/SupportGemUncut3": {
+"chaos": [
+12264,
+4614
+],
+"div": [
+2862,
+165
+],
+"ex": [
+36985,
+140157
+]
+},
+"Gems/SupportGemUncut4": {
+"chaos": [
+20660,
+6805
+],
+"div": [
+5008,
+361
+],
+"ex": [
+44374,
+213157
+]
+},
+"Gems/SupportGemUncut5": {
+"chaos": [
+1261499,
+367680
+],
+"div": [
+573946,
+13285
+],
+"ex": [
+1219636,
+5366735
+]
+},
+"Gems/SupportGemUruksSmelting": {
+"chaos": [
+18630,
+19215
+],
+"div": [
+2715,
+329
+],
+"ex": [
+41134,
+457821
+]
+},
+"Gems/SupportGemVilentasPropulsion": {
+"chaos": [
+2833,
+2445
+],
+"div": [
+1978,
+223
+],
+"ex": [
+11476,
+24260
+]
+},
+"Gems/SupportGemZarokhsRevolt": {
+"chaos": [
+654,
+3164
+],
+"div": [
+84,
+59
+],
+"ex": [
+820,
+14828
+]
+},
+"Gems/SupportOlrothsConviction": {
+"chaos": [
+343,
+328
+],
+"div": [
+49,
+6
+],
+"ex": [
+226,
+1326
+]
+},
+"MapFragments/CurrencyAfflictionFragment": {
+"chaos": [
+43880,
+7864975
+],
+"div": [
+79213,
+905164
+],
+"ex": [
+107,
+315908
+]
+},
+"MapFragments/CurrencyBreachFragment": {
+"chaos": [
+97388,
+1460561
+],
+"div": [
+33839,
+32017
+],
+"ex": [
+5371,
+1646619
+]
+},
+"MapFragments/CurrencyRitualBossFragment": {
+"chaos": [
+259268,
+1824425
+],
+"div": [
+92350,
+37993
+],
+"ex": [
+37966,
+4621034
+]
+},
+"MapFragments/VaultKeyAzmeriSpirits": {
+"chaos": [
+1,
+1730
+],
+"div": [
+346,
+83654
+]
+},
+"MapFragments/VaultKeyBreach": {
+"chaos": [
+79,
+13354
+],
+"div": [
+730,
+8538
+],
+"ex": [
+1,
+889
+]
+},
+"MapFragments/VaultKeyDelirium": {
+"chaos": [
+12,
+15024
+],
+"div": [
+1249,
+171033
+]
+},
+"MapFragments/VaultKeyExpedition": {
+"chaos": [
+501,
+20913
+],
+"div": [
+666,
+2836
+],
+"ex": [
+5,
+1326
+]
+},
+"MapFragments/VaultKeyPinnacle": {
+"chaos": [
+211,
+45675
+],
+"div": [
+2233,
+37034
+]
+},
+"MapFragments/VaultKeyRitual": {
+"chaos": [
+2105,
+31165
+],
+"div": [
+2312,
+3202
+],
+"ex": [
+184,
+38701
+]
+},
+"MapFragments/VaultKeySanctumRelic2": {
+"chaos": [
+1,
+860
+],
+"div": [
+378,
+20121
+]
+},
+"MapFragments/VaultKeyUltimatum": {
+"chaos": [
+22,
+5372
+],
+"div": [
+514,
+11685
+],
+"ex": [
+1,
+1465
+]
+},
+"MapFragments/VaultKeyWorldDrop": {
+"chaos": [
+159544,
+96008
+],
+"div": [
+152202,
+7986
+],
+"ex": [
+166331,
+1656245
+]
+},
+"Pinnacle/BurningMonolithKey1": {
+"chaos": [
+165624,
+10806498
+],
+"div": [
+156441,
+651153
+],
+"ex": [
+5607,
+6204312
+]
+},
+"Pinnacle/BurningMonolithKey2": {
+"chaos": [
+168734,
+9979720
+],
+"div": [
+157512,
+594058
+],
+"ex": [
+5521,
+5706067
+]
+},
+"Pinnacle/BurningMonolithKey3": {
+"chaos": [
+170420,
+9773702
+],
+"div": [
+158218,
+579439
+],
+"ex": [
+5507,
+5455064
+]
+},
+"Pinnacle/MothersoulCombined": {
+"chaos": [
+20029,
+1081173
+],
+"div": [
+62493,
+221280
+],
+"ex": [
+129,
+152006
+]
+},
+"Pinnacle/MothersoulEgg": {
+"chaos": [
+86244,
+1159078
+],
+"div": [
+20149,
+18838
+],
+"ex": [
+4103,
+799635
+]
+},
+"Pinnacle/MothersoulEmbryo": {
+"chaos": [
+81704,
+2927102
+],
+"div": [
+28879,
+67075
+],
+"ex": [
+1761,
+1014956
+]
+},
+"Pinnacle/RitualPinnacleEffigyPiece": {
+"chaos": [
+928653,
+470381
+],
+"div": [
+478870,
+21417
+],
+"ex": [
+193070,
+2098727
+]
+},
+"SoulCores/AmanamusGaze": {
+"chaos": [
+4070,
+516164
+],
+"div": [
+8544,
+74956
+],
+"ex": [
+135,
+297643
+]
+},
+"SoulCores/AugmentAnoint": {
+"chaos": [
+18,
+44982
+],
+"div": [
+8140,
+1694779
+]
+},
+"SoulCores/CarvedCunning": {
+"chaos": [
+1598,
+22807
+],
+"div": [
+291,
+369
+],
+"ex": [
+106,
+36558
+]
+},
+"SoulCores/CarvedMajesty": {
+"chaos": [
+254,
+95324
+],
+"div": [
+2900,
+76801
+],
+"ex": [
+2,
+5076
+]
+},
+"SoulCores/CarvedMischief": {
+"chaos": [
+1516,
+3556
+],
+"div": [
+65,
+15
+],
+"ex": [
+722,
+28898
+]
+},
+"SoulCores/CarvedTenacity": {
+"chaos": [
+6265,
+170209
+],
+"div": [
+2524,
+5088
+],
+"ex": [
+160,
+92857
+]
+},
+"SoulCores/EmergentInstinct": {
+"chaos": [
+458,
+649
+],
+"div": [
+187,
+28
+],
+"ex": [
+1132,
+9250
+]
+},
+"SoulCores/EmergentPossibility": {
+"chaos": [
+1152,
+147588
+],
+"div": [
+3018,
+24722
+],
+"ex": [
+3,
+2852
+]
+},
+"SoulCores/EmergentProtection": {
+"chaos": [
+1462,
+347468
+],
+"div": [
+6895,
+99646
+],
+"ex": [
+9,
+12238
+]
+},
+"SoulCores/EmergentVigour": {
+"chaos": [
+670,
+157328
+],
+"div": [
+3448,
+51310
+],
+"ex": [
+2,
+6994
+]
+},
+"SoulCores/IdolBat": {
+"chaos": [
+10998,
+1336839
+],
+"div": [
+31163,
+240368
+],
+"ex": [
+12,
+19530
+]
+},
+"SoulCores/IdolCorrupted1": {
+"chaos": [
+28729,
+45103
+],
+"div": [
+823,
+281
+],
+"ex": [
+16662,
+531158
+]
+},
+"SoulCores/IdolCorrupted2": {
+"chaos": [
+13464,
+18270
+],
+"div": [
+692,
+174
+],
+"ex": [
+13424,
+193503
+]
+},
+"SoulCores/IdolCorrupted3": {
+"chaos": [
+851,
+407
+],
+"div": [
+70,
+8
+],
+"ex": [
+1162,
+1999
+]
+},
+"SoulCores/IdolHawk": {
+"chaos": [
+12062,
+9226
+],
+"div": [
+646,
+347
+],
+"ex": [
+13479,
+228495
+]
+},
+"SoulCores/IdolPanther": {
+"chaos": [
+4149,
+3291
+],
+"div": [
+345,
+60
+],
+"ex": [
+4980,
+47728
+]
+},
+"SoulCores/IdolSpecial1": {
+"chaos": [
+3557,
+316676
+],
+"div": [
+3395,
+21985
+],
+"ex": [
+98,
+73821
+]
+},
+"SoulCores/IdolSpecial2": {
+"chaos": [
+727,
+497
+],
+"div": [
+65,
+12
+],
+"ex": [
+2686,
+11525
+]
+},
+"SoulCores/IdolSpecial3": {
+"chaos": [
+939,
+1020
+],
+"div": [
+157,
+24
+],
+"ex": [
+2140,
+12545
+]
+},
+"SoulCores/IdolSpecial4": {
+"chaos": [
+2350,
+4001
+],
+"div": [
+117,
+48
+],
+"ex": [
+4617,
+62958
+]
+},
+"SoulCores/IdolSpecial5": {
+"chaos": [
+1629,
+1786
+],
+"div": [
+107,
+11
+],
+"ex": [
+3584,
+32262
+]
+},
+"SoulCores/IdolSpecial6": {
+"chaos": [
+1863,
+1552
+],
+"div": [
+146,
+37
+],
+"ex": [
+3412,
+24263
+]
+},
+"SoulCores/IdolSpecial7": {
+"chaos": [
+368,
+399
+],
+"div": [
+40,
+9
+],
+"ex": [
+1155,
+3142
+]
+},
+"SoulCores/IdolStoat": {
+"chaos": [
+756,
+568
+],
+"div": [
+42,
+4
+],
+"ex": [
+1678,
+6839
+]
+},
+"SoulCores/KurgalsGaze": {
+"chaos": [
+2407,
+24497
+],
+"div": [
+345,
+390
+],
+"ex": [
+265,
+56314
+]
+},
+"SoulCores/RuneCold": {
+"chaos": [
+3503,
+1560
+],
+"div": [
+258,
+41
+],
+"ex": [
+9193,
+46877
+]
+},
+"SoulCores/RuneColdGreater": {
+"chaos": [
+22317,
+2912
+],
+"div": [
+3306,
+55
+],
+"ex": [
+77931,
+49498
+]
+},
+"SoulCores/RuneColdLesser": {
+"chaos": [
+6352,
+2237
+],
+"div": [
+404,
+30
+],
+"ex": [
+18719,
+87514
+]
+},
+"SoulCores/RuneColdPerfect": {
+"chaos": [
+5986,
+183975
+],
+"div": [
+5994,
+13051
+],
+"ex": [
+20,
+19718
+]
+},
+"SoulCores/RuneConvertChaos": {
+"chaos": [
+9631,
+12374
+],
+"div": [
+1382,
+228
+],
+"ex": [
+7005,
+115747
+]
+},
+"SoulCores/RuneConvertCold": {
+"chaos": [
+736,
+660
+],
+"div": [
+154,
+35
+],
+"ex": [
+2404,
+8835
+]
+},
+"SoulCores/RuneConvertFire": {
+"chaos": [
+3118,
+1991
+],
+"div": [
+315,
+50
+],
+"ex": [
+5066,
+26235
+]
+},
+"SoulCores/RuneConvertLightning": {
+"chaos": [
+847,
+784
+],
+"div": [
+97,
+21
+],
+"ex": [
+1199,
+3677
+]
+},
+"SoulCores/RuneDexterity": {
+"chaos": [
+551,
+593
+],
+"div": [
+40,
+15
+],
+"ex": [
+2449,
+10754
+]
+},
+"SoulCores/RuneDexterityGreater": {
+"chaos": [
+7526,
+1970
+],
+"div": [
+644,
+25
+],
+"ex": [
+20747,
+25731
+]
+},
+"SoulCores/RuneDexterityLesser": {
+"chaos": [
+1136,
+934
+],
+"div": [
+157,
+15
+],
+"ex": [
+4651,
+26530
+]
+},
+"SoulCores/RuneDexterityPerfect": {
+"chaos": [
+1336,
+42764
+],
+"div": [
+1616,
+4012
+],
+"ex": [
+4,
+3812
+]
+},
+"SoulCores/RuneEnhance": {
+"chaos": [
+11824,
+17704
+],
+"div": [
+3569,
+414
+],
+"ex": [
+12263,
+317520
+]
+},
+"SoulCores/RuneEnhanceGreater": {
+"chaos": [
+422936,
+67483
+],
+"div": [
+196985,
+2671
+],
+"ex": [
+377950,
+928175
+]
+},
+"SoulCores/RuneEnhanceLesser": {
+"chaos": [
+12416,
+6493
+],
+"div": [
+1917,
+151
+],
+"ex": [
+24985,
+213780
+]
+},
+"SoulCores/RuneEnhancePerfect": {
+"chaos": [
+31369,
+907207
+],
+"div": [
+45608,
+91478
+],
+"ex": [
+739,
+599894
+]
+},
+"SoulCores/RuneFire": {
+"chaos": [
+1662,
+1101
+],
+"div": [
+204,
+20
+],
+"ex": [
+5901,
+21166
+]
+},
+"SoulCores/RuneFireGreater": {
+"chaos": [
+24373,
+3247
+],
+"div": [
+4798,
+44
+],
+"ex": [
+86614,
+53446
+]
+},
+"SoulCores/RuneFireLesser": {
+"chaos": [
+4989,
+663
+],
+"div": [
+187,
+9
+],
+"ex": [
+10292,
+16001
+]
+},
+"SoulCores/RuneFirePerfect": {
+"chaos": [
+6768,
+207577
+],
+"div": [
+8402,
+18524
+],
+"ex": [
+37,
+31549
+]
+},
+"SoulCores/RuneIntelligence": {
+"chaos": [
+1020,
+525
+],
+"div": [
+122,
+23
+],
+"ex": [
+3693,
+19087
+]
+},
+"SoulCores/RuneIntelligenceGreater": {
+"chaos": [
+7161,
+1802
+],
+"div": [
+1017,
+44
+],
+"ex": [
+21431,
+26291
+]
+},
+"SoulCores/RuneIntelligenceLesser": {
+"chaos": [
+1348,
+919
+],
+"div": [
+101,
+13
+],
+"ex": [
+4427,
+22165
+]
+},
+"SoulCores/RuneIntelligencePerfect": {
+"chaos": [
+1505,
+47710
+],
+"div": [
+1766,
+4242
+],
+"ex": [
+7,
+5285
+]
+},
+"SoulCores/RuneLife": {
+"chaos": [
+3629,
+7434
+],
+"div": [
+257,
+82
+],
+"ex": [
+6466,
+87439
+]
+},
+"SoulCores/RuneLifeGreater": {
+"chaos": [
+66467,
+18840
+],
+"div": [
+7417,
+389
+],
+"ex": [
+106222,
+345801
+]
+},
+"SoulCores/RuneLifeLesser": {
+"chaos": [
+10947,
+11382
+],
+"div": [
+925,
+92
+],
+"ex": [
+18855,
+253098
+]
+},
+"SoulCores/RuneLifePerfect": {
+"chaos": [
+19954,
+612333
+],
+"div": [
+19064,
+40591
+],
+"ex": [
+24,
+11872
+]
+},
+"SoulCores/RuneLifeRecovery": {
+"chaos": [
+72,
+281
+],
+"div": [
+25,
+10
+],
+"ex": [
+554,
+2989
+]
+},
+"SoulCores/RuneLifeRecoveryGreater": {
+"chaos": [
+6611,
+1965
+],
+"div": [
+865,
+37
+],
+"ex": [
+15987,
+10787
+]
+},
+"SoulCores/RuneLifeRecoveryLesser": {
+"chaos": [
+146,
+59
+],
+"div": [
+19,
+2038
+],
+"ex": [
+1647,
+2609
+]
+},
+"SoulCores/RuneLifeRecoveryPerfect": {
+"chaos": [
+1797,
+60007
+],
+"div": [
+1915,
+4555
+],
+"ex": [
+11,
+6923
+]
+},
+"SoulCores/RuneLightning": {
+"chaos": [
+3612,
+1468
+],
+"div": [
+475,
+19
+],
+"ex": [
+9450,
+50986
+]
+},
+"SoulCores/RuneLightningGreater": {
+"chaos": [
+28768,
+4641
+],
+"div": [
+4534,
+95
+],
+"ex": [
+104814,
+78141
+]
+},
+"SoulCores/RuneLightningLesser": {
+"chaos": [
+5700,
+814
+],
+"div": [
+205,
+22
+],
+"ex": [
+19669,
+40831
+]
+},
+"SoulCores/RuneLightningPerfect": {
+"chaos": [
+7170,
+220286
+],
+"div": [
+7410,
+16169
+],
+"ex": [
+48,
+32929
+]
+},
+"SoulCores/RuneMana": {
+"chaos": [
+186,
+118
+],
+"div": [
+32,
+14
+],
+"ex": [
+968,
+1082
+]
+},
+"SoulCores/RuneManaGreater": {
+"chaos": [
+11086,
+3355
+],
+"div": [
+1311,
+35
+],
+"ex": [
+26142,
+13662
+]
+},
+"SoulCores/RuneManaLesser": {
+"chaos": [
+325,
+52
+],
+"div": [
+5,
+1
+],
+"ex": [
+3753,
+2600
+]
+},
+"SoulCores/RuneManaPerfect": {
+"chaos": [
+4179,
+131873
+],
+"div": [
+3452,
+8240
+],
+"ex": [
+18,
+15280
+]
+},
+"SoulCores/RuneManaRecovery": {
+"chaos": [
+48,
+40
+],
+"div": [
+45,
+11
+],
+"ex": [
+560,
+1779
+]
+},
+"SoulCores/RuneManaRecoveryGreater": {
+"chaos": [
+2510,
+182
+],
+"div": [
+327,
+11
+],
+"ex": [
+9426,
+2157
+]
+},
+"SoulCores/RuneManaRecoveryLesser": {
+"chaos": [
+141,
+68
+],
+"div": [
+4,
+3
+],
+"ex": [
+741,
+896
+]
+},
+"SoulCores/RuneManaRecoveryPerfect": {
+"chaos": [
+482,
+14889
+],
+"div": [
+713,
+1772
+],
+"ex": [
+11,
+10912
+]
+},
+"SoulCores/RuneOfTheAncients1": {
+"chaos": [
+1791,
+2115
+],
+"div": [
+216,
+22
+],
+"ex": [
+4367,
+18007
+]
+},
+"SoulCores/RuneOfTheAncients10": {
+"chaos": [
+523,
+543
+],
+"div": [
+66,
+14
+],
+"ex": [
+2442,
+9113
+]
+},
+"SoulCores/RuneOfTheAncients11": {
+"chaos": [
+21,
+16
+],
+"ex": [
+64,
+61
+]
+},
+"SoulCores/RuneOfTheAncients12": {
+"chaos": [
+57,
+59
+],
+"div": [
+9,
+3
+],
+"ex": [
+137,
+190
+]
+},
+"SoulCores/RuneOfTheAncients13": {
+"chaos": [
+849,
+1211
+],
+"div": [
+100,
+14
+],
+"ex": [
+1582,
+6573
+]
+},
+"SoulCores/RuneOfTheAncients14": {
+"chaos": [
+1277,
+1308
+],
+"div": [
+119,
+23
+],
+"ex": [
+2730,
+16547
+]
+},
+"SoulCores/RuneOfTheAncients15": {
+"chaos": [
+7774,
+12197
+],
+"div": [
+389,
+168
+],
+"ex": [
+10098,
+180509
+]
+},
+"SoulCores/RuneOfTheAncients16": {
+"chaos": [
+10173,
+11834
+],
+"div": [
+569,
+56
+],
+"ex": [
+12111,
+228950
+]
+},
+"SoulCores/RuneOfTheAncients17": {
+"chaos": [
+216,
+221
+],
+"div": [
+12,
+4
+],
+"ex": [
+797,
+2576
+]
+},
+"SoulCores/RuneOfTheAncients18": {
+"chaos": [
+41002,
+149043
+],
+"div": [
+2426,
+758
+],
+"ex": [
+15588,
+1150572
+]
+},
+"SoulCores/RuneOfTheAncients19": {
+"chaos": [
+1831,
+2950
+],
+"div": [
+73,
+13
+],
+"ex": [
+3911,
+39928
+]
+},
+"SoulCores/RuneOfTheAncients2": {
+"chaos": [
+202,
+189
+],
+"div": [
+15,
+10
+],
+"ex": [
+601,
+1617
+]
+},
+"SoulCores/RuneOfTheAncients20": {
+"chaos": [
+27063,
+96406
+],
+"div": [
+2559,
+695
+],
+"ex": [
+10528,
+743843
+]
+},
+"SoulCores/RuneOfTheAncients21": {
+"chaos": [
+1349,
+1123
+],
+"div": [
+207,
+31
+],
+"ex": [
+4836,
+17977
+]
+},
+"SoulCores/RuneOfTheAncients22": {
+"chaos": [
+3139,
+4092
+],
+"div": [
+826,
+78
+],
+"ex": [
+8318,
+87098
+]
+},
+"SoulCores/RuneOfTheAncients23": {
+"chaos": [
+413,
+582
+],
+"div": [
+32,
+10
+],
+"ex": [
+819,
+2445
+]
+},
+"SoulCores/RuneOfTheAncients24": {
+"chaos": [
+3524,
+4805
+],
+"div": [
+144,
+22
+],
+"ex": [
+5222,
+93089
+]
+},
+"SoulCores/RuneOfTheAncients25": {
+"chaos": [
+83,
+40
+],
+"ex": [
+174,
+137
+]
+},
+"SoulCores/RuneOfTheAncients26": {
+"chaos": [
+60,
+56
+],
+"div": [
+8,
+2
+],
+"ex": [
+120,
+116
+]
+},
+"SoulCores/RuneOfTheAncients27": {
+"chaos": [
+193,
+191
+],
+"div": [
+16,
+6
+],
+"ex": [
+637,
+2319
+]
+},
+"SoulCores/RuneOfTheAncients28": {
+"chaos": [
+34,
+23
+],
+"div": [
+8,
+4
+],
+"ex": [
+92,
+113
+]
+},
+"SoulCores/RuneOfTheAncients29": {
+"chaos": [
+34,
+34
+],
+"div": [
+2,
+1
+],
+"ex": [
+148,
+453
+]
+},
+"SoulCores/RuneOfTheAncients3": {
+"chaos": [
+185,
+180
+],
+"div": [
+21,
+7
+],
+"ex": [
+403,
+917
+]
+},
+"SoulCores/RuneOfTheAncients4": {
+"chaos": [
+363,
+445
+],
+"div": [
+49,
+10
+],
+"ex": [
+1088,
+4410
+]
+},
+"SoulCores/RuneOfTheAncients5": {
+"chaos": [
+152,
+45
+],
+"ex": [
+340,
+142
+]
+},
+"SoulCores/RuneOfTheAncients6": {
+"chaos": [
+25,
+10
+],
+"ex": [
+129,
+59
+]
+},
+"SoulCores/RuneOfTheAncients7": {
+"chaos": [
+208,
+201
+],
+"div": [
+49,
+27
+],
+"ex": [
+598,
+1870
+]
+},
+"SoulCores/RuneOfTheAncients8": {
+"chaos": [
+166,
+125
+],
+"div": [
+19,
+8
+],
+"ex": [
+358,
+378
+]
+},
+"SoulCores/RuneOfTheAncients9": {
+"chaos": [
+3590,
+3515
+],
+"div": [
+298,
+41
+],
+"ex": [
+7533,
+53586
+]
+},
+"SoulCores/RuneSpecial1": {
+"chaos": [
+9964,
+176855
+],
+"div": [
+4000,
+5709
+],
+"ex": [
+633,
+192031
+]
+},
+"SoulCores/RuneSpecial10": {
+"chaos": [
+21796,
+27032
+],
+"div": [
+1032,
+199
+],
+"ex": [
+25417,
+414768
+]
+},
+"SoulCores/RuneSpecial11": {
+"chaos": [
+2608,
+2087
+],
+"div": [
+224,
+15
+],
+"ex": [
+5744,
+26451
+]
+},
+"SoulCores/RuneSpecial12": {
+"chaos": [
+3807,
+3426
+],
+"div": [
+243,
+75
+],
+"ex": [
+8544,
+66315
+]
+},
+"SoulCores/RuneSpecial13": {
+"chaos": [
+22287,
+17282
+],
+"div": [
+1750,
+224
+],
+"ex": [
+31425,
+318169
+]
+},
+"SoulCores/RuneSpecial14": {
+"chaos": [
+1705,
+793
+],
+"div": [
+229,
+19
+],
+"ex": [
+4531,
+7346
+]
+},
+"SoulCores/RuneSpecial15": {
+"chaos": [
+9626,
+10338
+],
+"div": [
+792,
+110
+],
+"ex": [
+19457,
+224571
+]
+},
+"SoulCores/RuneSpecial16": {
+"chaos": [
+2870,
+2408
+],
+"div": [
+262,
+22
+],
+"ex": [
+7175,
+33855
+]
+},
+"SoulCores/RuneSpecial17": {
+"chaos": [
+6183,
+4896
+],
+"div": [
+474,
+107
+],
+"ex": [
+14195,
+104128
+]
+},
+"SoulCores/RuneSpecial18": {
+"chaos": [
+17238,
+18624
+],
+"div": [
+1206,
+117
+],
+"ex": [
+16090,
+367591
+]
+},
+"SoulCores/RuneSpecial19": {
+"chaos": [
+930,
+805
+],
+"div": [
+106,
+27
+],
+"ex": [
+1779,
+5226
+]
+},
+"SoulCores/RuneSpecial2": {
+"chaos": [
+3643,
+11266
+],
+"div": [
+695,
+261
+],
+"ex": [
+1510,
+61497
+]
+},
+"SoulCores/RuneSpecial20": {
+"chaos": [
+4408,
+2410
+],
+"div": [
+213,
+23
+],
+"ex": [
+10496,
+73924
+]
+},
+"SoulCores/RuneSpecial21": {
+"chaos": [
+888,
+308
+],
+"ex": [
+1197,
+1448
+]
+},
+"SoulCores/RuneSpecial22": {
+"chaos": [
+606,
+550
+],
+"div": [
+91,
+9
+],
+"ex": [
+1483,
+2272
+]
+},
+"SoulCores/RuneSpecial23": {
+"chaos": [
+672,
+487
+],
+"div": [
+89,
+20
+],
+"ex": [
+1548,
+2416
+]
+},
+"SoulCores/RuneSpecial24": {
+"chaos": [
+6754,
+5166
+],
+"div": [
+745,
+92
+],
+"ex": [
+15451,
+87992
+]
+},
+"SoulCores/RuneSpecial25": {
+"chaos": [
+9887,
+9190
+],
+"div": [
+463,
+63
+],
+"ex": [
+12814,
+155824
+]
+},
+"SoulCores/RuneSpecial3": {
+"chaos": [
+8613,
+600873
+],
+"div": [
+10142,
+49607
+],
+"ex": [
+154,
+166203
+]
+},
+"SoulCores/RuneSpecial4": {
+"chaos": [
+3684,
+12712
+],
+"div": [
+353,
+94
+],
+"ex": [
+1633,
+71084
+]
+},
+"SoulCores/RuneSpecial5": {
+"chaos": [
+57352,
+141296
+],
+"div": [
+4680,
+1041
+],
+"ex": [
+23947,
+1121179
+]
+},
+"SoulCores/RuneSpecial6": {
+"chaos": [
+42809,
+52716
+],
+"div": [
+2515,
+322
+],
+"ex": [
+36241,
+742335
+]
+},
+"SoulCores/RuneSpecial7": {
+"chaos": [
+17256,
+15922
+],
+"div": [
+1641,
+161
+],
+"ex": [
+24947,
+301217
+]
+},
+"SoulCores/RuneSpecial8": {
+"chaos": [
+582,
+369
+],
+"div": [
+14,
+2
+],
+"ex": [
+1131,
+1578
+]
+},
+"SoulCores/RuneSpecial9": {
+"chaos": [
+69442,
+193956
+],
+"div": [
+8239,
+1597
+],
+"ex": [
+28612,
+1621224
+]
+},
+"SoulCores/RuneStrength": {
+"chaos": [
+1771,
+1762
+],
+"div": [
+229,
+34
+],
+"ex": [
+5148,
+37594
+]
+},
+"SoulCores/RuneStrengthGreater": {
+"chaos": [
+67994,
+24472
+],
+"div": [
+6336,
+422
+],
+"ex": [
+89619,
+427331
+]
+},
+"SoulCores/RuneStrengthLesser": {
+"chaos": [
+2819,
+4503
+],
+"div": [
+895,
+53
+],
+"ex": [
+6911,
+88424
+]
+},
+"SoulCores/RuneStrengthPerfect": {
+"chaos": [
+12699,
+392171
+],
+"div": [
+15636,
+33627
+],
+"ex": [
+20,
+17854
+]
+},
+"SoulCores/RuneStun": {
+"chaos": [
+56,
+42
+],
+"ex": [
+327,
+271
+]
+},
+"SoulCores/RuneStunGreater": {
+"chaos": [
+3253,
+273
+],
+"div": [
+184,
+7
+],
+"ex": [
+9174,
+1126
+]
+},
+"SoulCores/RuneStunLesser": {
+"chaos": [
+33,
+8
+],
+"div": [
+10,
+1
+],
+"ex": [
+408,
+136
+]
+},
+"SoulCores/RuneStunPerfect": {
+"chaos": [
+416,
+14025
+],
+"div": [
+322,
+826
+],
+"ex": [
+1,
+1200
+]
+},
+"SoulCores/RuneUpgrade": {
+"chaos": [
+472782,
+4842320
+],
+"div": [
+189330,
+128677
+],
+"ex": [
+50341,
+9147593
+]
+},
+"SoulCores/RuneWard1Greater": {
+"chaos": [
+2004,
+1196
+],
+"div": [
+68,
+23
+],
+"ex": [
+3837,
+20803
+]
+},
+"SoulCores/RuneWard1Lesser": {
+"chaos": [
+45,
+74
+],
+"ex": [
+193,
+1160
+]
+},
+"SoulCores/RuneWard1Normal": {
+"chaos": [
+63,
+193
+],
+"div": [
+5,
+4
+],
+"ex": [
+254,
+1487
+]
+},
+"SoulCores/RuneWard1Perfect": {
+"chaos": [
+280,
+9483
+],
+"div": [
+290,
+708
+],
+"ex": [
+1,
+111
+]
+},
+"SoulCores/RuneWard2Greater": {
+"chaos": [
+392,
+195
+],
+"div": [
+20,
+4
+],
+"ex": [
+1120,
+2512
+]
+},
+"SoulCores/RuneWard2Lesser": {
+"chaos": [
+1,
+1
+],
+"div": [
+1,
+1
+]
+},
+"SoulCores/RuneWard2Normal": {
+"chaos": [
+17,
+80
+],
+"div": [
+11,
+5
+],
+"ex": [
+21,
+254
+]
+},
+"SoulCores/RuneWard2Perfect": {
+"chaos": [
+93,
+2946
+],
+"div": [
+83,
+236
+]
+},
+"SoulCores/RuneWardSpecial1": {
+"chaos": [
+4136,
+3029
+],
+"div": [
+431,
+22
+],
+"ex": [
+8868,
+48018
+]
+},
+"SoulCores/RuneWardSpecial10": {
+"chaos": [
+8,
+8
+],
+"ex": [
+42,
+78
+]
+},
+"SoulCores/RuneWardSpecial13": {
+"chaos": [
+64,
+128
+],
+"div": [
+8,
+4
+],
+"ex": [
+132,
+321
+]
+},
+"SoulCores/RuneWardSpecial14": {
+"chaos": [
+2888,
+3900
+],
+"div": [
+242,
+63
+],
+"ex": [
+7480,
+66574
+]
+},
+"SoulCores/RuneWardSpecial15": {
+"chaos": [
+1126,
+1075
+],
+"div": [
+106,
+17
+],
+"ex": [
+2269,
+16024
+]
+},
+"SoulCores/RuneWardSpecial16": {
+"chaos": [
+240,
+512
+],
+"div": [
+8,
+4
+],
+"ex": [
+438,
+2160
+]
+},
+"SoulCores/RuneWardSpecial18": {
+"chaos": [
+711,
+1131
+],
+"div": [
+13,
+5
+],
+"ex": [
+1456,
+8491
+]
+},
+"SoulCores/RuneWardSpecial19": {
+"chaos": [
+43,
+32
+],
+"ex": [
+114,
+109
+]
+},
+"SoulCores/RuneWardSpecial2": {
+"chaos": [
+143,
+126
+],
+"div": [
+24,
+7
+],
+"ex": [
+362,
+353
+]
+},
+"SoulCores/RuneWardSpecial20": {
+"chaos": [
+157,
+156
+],
+"div": [
+6,
+5
+],
+"ex": [
+388,
+1346
+]
+},
+"SoulCores/RuneWardSpecial21": {
+"chaos": [
+30,
+30
+],
+"ex": [
+180,
+269
+]
+},
+"SoulCores/RuneWardSpecial23": {
+"chaos": [
+640,
+1071
+],
+"div": [
+19,
+3
+],
+"ex": [
+1574,
+8873
+]
+},
+"SoulCores/RuneWardSpecial24": {
+"chaos": [
+126,
+117
+],
+"div": [
+4,
+2
+],
+"ex": [
+296,
+284
+]
+},
+"SoulCores/RuneWardSpecial3": {
+"chaos": [
+932,
+1751
+],
+"div": [
+112,
+13
+],
+"ex": [
+2587,
+13383
+]
+},
+"SoulCores/RuneWardSpecial4": {
+"chaos": [
+29,
+27
+],
+"div": [
+4,
+1
+],
+"ex": [
+42,
+34
+]
+},
+"SoulCores/RuneWardSpecial8": {
+"chaos": [
+97,
+77
+],
+"div": [
+15,
+2
+],
+"ex": [
+357,
+312
+]
+},
+"SoulCores/RuneWardSpecial9": {
+"chaos": [
+50,
+20
+],
+"div": [
+5,
+1
+],
+"ex": [
+108,
+87
+]
+},
+"SoulCores/RuneWarpingAdditionalCraftedMod": {
+"chaos": [
+65690,
+1793765
+],
+"div": [
+32943,
+64704
+],
+"ex": [
+1858,
+1052914
+]
+},
+"SoulCores/RuneWarpingAdditionalSuffix": {
+"chaos": [
+10901,
+147897
+],
+"div": [
+3859,
+4499
+],
+"ex": [
+738,
+183448
+]
+},
+"SoulCores/RuneWarpingBerserkerInfluence": {
+"chaos": [
+6675,
+22095
+],
+"div": [
+1008,
+248
+],
+"ex": [
+1987,
+89747
+]
+},
+"SoulCores/RuneWarpingCreateJewelSocket": {
+"chaos": [
+25829,
+296723
+],
+"div": [
+4733,
+4404
+],
+"ex": [
+2724,
+622428
+]
+},
+"SoulCores/RuneWarpingDecayInfluence": {
+"chaos": [
+17084,
+132782
+],
+"div": [
+1911,
+1325
+],
+"ex": [
+2191,
+264311
+]
+},
+"SoulCores/RuneWarpingDestructionInfluence": {
+"chaos": [
+1435,
+1519
+],
+"div": [
+557,
+87
+],
+"ex": [
+1736,
+17011
+]
+},
+"SoulCores/RuneWarpingMarksmanInfluence": {
+"chaos": [
+30742,
+258971
+],
+"div": [
+4976,
+3454
+],
+"ex": [
+3749,
+550379
+]
+},
+"SoulCores/RuneWarpingOlrothsLegacy": {
+"chaos": [
+48,
+168805
+],
+"div": [
+13387,
+3393399
+],
+"ex": [
+1,
+16544
+]
+},
+"SoulCores/RuneWarpingSoulInfluence": {
+"chaos": [
+4972,
+10671
+],
+"div": [
+634,
+232
+],
+"ex": [
+3009,
+57184
+]
+},
+"SoulCores/RuneWarpingTimeInfluence": {
+"chaos": [
+36551,
+330849
+],
+"div": [
+5257,
+3845
+],
+"ex": [
+4044,
+521591
+]
+},
+"SoulCores/SoulCoreBleed": {
+"chaos": [
+63070,
+76072
+],
+"div": [
+1123,
+144
+],
+"ex": [
+43624,
+822738
+]
+},
+"SoulCores/SoulCoreChaos": {
+"chaos": [
+156302,
+732376
+],
+"div": [
+28040,
+8407
+],
+"ex": [
+40359,
+3596338
+]
+},
+"SoulCores/SoulCoreCrit": {
+"chaos": [
+27443,
+54749
+],
+"div": [
+1109,
+287
+],
+"ex": [
+14291,
+574165
+]
+},
+"SoulCores/SoulCoreDexterity": {
+"chaos": [
+7351,
+10422
+],
+"div": [
+497,
+97
+],
+"ex": [
+5320,
+120067
+]
+},
+"SoulCores/SoulCoreElemental": {
+"chaos": [
+70321,
+92017
+],
+"div": [
+1587,
+195
+],
+"ex": [
+44441,
+833522
+]
+},
+"SoulCores/SoulCoreEnlighten": {
+"chaos": [
+94354,
+338788
+],
+"div": [
+15022,
+4232
+],
+"ex": [
+31035,
+2271375
+]
+},
+"SoulCores/SoulCoreFreeze": {
+"chaos": [
+11830,
+14483
+],
+"div": [
+245,
+47
+],
+"ex": [
+9292,
+177566
+]
+},
+"SoulCores/SoulCoreIgnite": {
+"chaos": [
+25341,
+38963
+],
+"div": [
+1978,
+218
+],
+"ex": [
+14251,
+342379
+]
+},
+"SoulCores/SoulCoreIntelligence": {
+"chaos": [
+15615,
+38959
+],
+"div": [
+715,
+165
+],
+"ex": [
+7600,
+326719
+]
+},
+"SoulCores/SoulCoreLight": {
+"chaos": [
+25414,
+750743
+],
+"div": [
+14662,
+30638
+],
+"ex": [
+1675,
+777088
+]
+},
+"SoulCores/SoulCoreMaxLife": {
+"chaos": [
+48896,
+1196392
+],
+"div": [
+18226,
+28432
+],
+"ex": [
+4146,
+1731724
+]
+},
+"SoulCores/SoulCoreMaxMana": {
+"chaos": [
+25514,
+41495
+],
+"div": [
+1364,
+284
+],
+"ex": [
+12571,
+336447
+]
+},
+"SoulCores/SoulCoreShock": {
+"chaos": [
+11909,
+14828
+],
+"div": [
+204,
+40
+],
+"ex": [
+9121,
+176072
+]
+},
+"SoulCores/SoulCoreSpecial1": {
+"chaos": [
+3952,
+3769
+],
+"div": [
+186,
+15
+],
+"ex": [
+4823,
+33818
+]
+},
+"SoulCores/SoulCoreSpecial10": {
+"chaos": [
+3821,
+10630
+],
+"div": [
+284,
+92
+],
+"ex": [
+1274,
+72967
+]
+},
+"SoulCores/SoulCoreSpecial11": {
+"chaos": [
+2613,
+2411
+],
+"div": [
+251,
+30
+],
+"ex": [
+4514,
+46152
+]
+},
+"SoulCores/SoulCoreSpecial12": {
+"chaos": [
+2750,
+2920
+],
+"div": [
+172,
+19
+],
+"ex": [
+2697,
+31803
+]
+},
+"SoulCores/SoulCoreSpecial13": {
+"chaos": [
+1339,
+1330
+],
+"div": [
+29,
+5
+],
+"ex": [
+3286,
+14590
+]
+},
+"SoulCores/SoulCoreSpecial14": {
+"chaos": [
+5157,
+5580
+],
+"div": [
+380,
+81
+],
+"ex": [
+6017,
+48589
+]
+},
+"SoulCores/SoulCoreSpecial15": {
+"chaos": [
+2643,
+2461
+],
+"div": [
+59,
+8
+],
+"ex": [
+4777,
+18725
+]
+},
+"SoulCores/SoulCoreSpecial16": {
+"chaos": [
+1431,
+1984
+],
+"div": [
+46,
+19
+],
+"ex": [
+1214,
+7784
+]
+},
+"SoulCores/SoulCoreSpecial17": {
+"chaos": [
+5737,
+222627
+],
+"div": [
+3087,
+8658
+],
+"ex": [
+239,
+125009
+]
+},
+"SoulCores/SoulCoreSpecial18": {
+"chaos": [
+1019,
+1295
+],
+"div": [
+20,
+4
+],
+"ex": [
+1201,
+5257
+]
+},
+"SoulCores/SoulCoreSpecial19": {
+"chaos": [
+1769,
+3318
+],
+"div": [
+87,
+46
+],
+"ex": [
+1134,
+13936
+]
+},
+"SoulCores/SoulCoreSpecial2": {
+"chaos": [
+4642,
+3019
+],
+"div": [
+182,
+23
+],
+"ex": [
+6913,
+46430
+]
+},
+"SoulCores/SoulCoreSpecial20": {
+"chaos": [
+3426,
+10754
+],
+"div": [
+226,
+84
+],
+"ex": [
+1343,
+57132
+]
+},
+"SoulCores/SoulCoreSpecial21": {
+"chaos": [
+2302,
+591155
+],
+"div": [
+8610,
+150319
+],
+"ex": [
+33,
+104721
+]
+},
+"SoulCores/SoulCoreSpecial22": {
+"chaos": [
+1941,
+3943
+],
+"div": [
+164,
+52
+],
+"ex": [
+1196,
+25922
+]
+},
+"SoulCores/SoulCoreSpecial23": {
+"chaos": [
+3903,
+450626
+],
+"div": [
+6248,
+49794
+],
+"ex": [
+58,
+85170
+]
+},
+"SoulCores/SoulCoreSpecial24": {
+"chaos": [
+2186,
+3380
+],
+"div": [
+60,
+26
+],
+"ex": [
+1519,
+14519
+]
+},
+"SoulCores/SoulCoreSpecial25": {
+"chaos": [
+1006,
+1192
+],
+"div": [
+76,
+11
+],
+"ex": [
+1301,
+10110
+]
+},
+"SoulCores/SoulCoreSpecial26": {
+"chaos": [
+2820,
+5907
+],
+"div": [
+219,
+93
+],
+"ex": [
+1609,
+65243
+]
+},
+"SoulCores/SoulCoreSpecial27": {
+"chaos": [
+4338,
+15236
+],
+"div": [
+287,
+159
+],
+"ex": [
+1037,
+73462
+]
+},
+"SoulCores/SoulCoreSpecial28": {
+"chaos": [
+4064,
+19662
+],
+"div": [
+716,
+446
+],
+"ex": [
+1206,
+73598
+]
+},
+"SoulCores/SoulCoreSpecial29": {
+"chaos": [
+6807,
+82175
+],
+"div": [
+1440,
+1446
+],
+"ex": [
+684,
+144039
+]
+},
+"SoulCores/SoulCoreSpecial3": {
+"chaos": [
+4982,
+3784
+],
+"div": [
+399,
+115
+],
+"ex": [
+6319,
+51951
+]
+},
+"SoulCores/SoulCoreSpecial30": {
+"chaos": [
+6802,
+158954
+],
+"div": [
+2359,
+3872
+],
+"ex": [
+425,
+153988
+]
+},
+"SoulCores/SoulCoreSpecial31": {
+"chaos": [
+4753,
+20795
+],
+"div": [
+402,
+363
+],
+"ex": [
+1154,
+83355
+]
+},
+"SoulCores/SoulCoreSpecial32": {
+"chaos": [
+2623,
+4738
+],
+"div": [
+274,
+66
+],
+"ex": [
+1651,
+36022
+]
+},
+"SoulCores/SoulCoreSpecial4": {
+"chaos": [
+3388,
+3800
+],
+"div": [
+681,
+93
+],
+"ex": [
+7338,
+74932
+]
+},
+"SoulCores/SoulCoreSpecial5": {
+"chaos": [
+17636,
+398744
+],
+"div": [
+5720,
+8049
+],
+"ex": [
+1162,
+475609
+]
+},
+"SoulCores/SoulCoreSpecial6": {
+"chaos": [
+12820,
+1043474
+],
+"div": [
+13972,
+77361
+],
+"ex": [
+288,
+247399
+]
+},
+"SoulCores/SoulCoreSpecial7": {
+"chaos": [
+1807,
+1626
+],
+"div": [
+190,
+25
+],
+"ex": [
+2186,
+18571
+]
+},
+"SoulCores/SoulCoreSpecial8": {
+"chaos": [
+4113,
+393318
+],
+"div": [
+5745,
+37060
+],
+"ex": [
+99,
+96602
+]
+},
+"SoulCores/SoulCoreSpecial9": {
+"chaos": [
+2924,
+7044
+],
+"div": [
+174,
+148
+],
+"ex": [
+1600,
+52542
+]
+},
+"SoulCores/SoulCoreSpeed": {
+"chaos": [
+46456,
+236587
+],
+"div": [
+5460,
+2003
+],
+"ex": [
+10405,
+1105009
+]
+},
+"SoulCores/SoulCoreStrength": {
+"chaos": [
+8864,
+15846
+],
+"div": [
+343,
+148
+],
+"ex": [
+6531,
+154010
+]
+},
+"SoulCores/SoulCoreVision": {
+"chaos": [
+15240,
+18763
+],
+"div": [
+229,
+54
+],
+"ex": [
+10066,
+178423
+]
+},
+"SoulCores/TalismanBear": {
+"chaos": [
+19125,
+13153
+],
+"div": [
+1447,
+128
+],
+"ex": [
+28783,
+297575
+]
+},
+"SoulCores/TalismanBoar": {
+"chaos": [
+9862,
+7018
+],
+"div": [
+696,
+58
+],
+"ex": [
+24394,
+128408
+]
+},
+"SoulCores/TalismanCat": {
+"chaos": [
+1897,
+890
+],
+"div": [
+181,
+15
+],
+"ex": [
+4699,
+6591
+]
+},
+"SoulCores/TalismanFox": {
+"chaos": [
+13759,
+52300
+],
+"div": [
+1096,
+427
+],
+"ex": [
+4772,
+299817
+]
+},
+"SoulCores/TalismanMonkey": {
+"chaos": [
+21637,
+669497
+],
+"div": [
+11237,
+24479
+],
+"ex": [
+1187,
+718596
+]
+},
+"SoulCores/TalismanOwl": {
+"chaos": [
+8812,
+4245
+],
+"div": [
+957,
+51
+],
+"ex": [
+10568,
+42926
+]
+},
+"SoulCores/TalismanOx": {
+"chaos": [
+41278,
+32281
+],
+"div": [
+1783,
+249
+],
+"ex": [
+40923,
+438300
+]
+},
+"SoulCores/TalismanRabbit": {
+"chaos": [
+68652,
+294720
+],
+"div": [
+7375,
+2500
+],
+"ex": [
+11829,
+1530093
+]
+},
+"SoulCores/TalismanSnake": {
+"chaos": [
+6753,
+2896
+],
+"div": [
+474,
+27
+],
+"ex": [
+11122,
+40525
+]
+},
+"SoulCores/TalismanSpecial1": {
+"chaos": [
+42665,
+777278
+],
+"div": [
+10149,
+13172
+],
+"ex": [
+3089,
+1215595
+]
+},
+"SoulCores/TalismanSpecial2": {
+"chaos": [
+2636,
+2342
+],
+"div": [
+157,
+15
+],
+"ex": [
+5157,
+48610
+]
+},
+"SoulCores/TalismanSpecial3": {
+"chaos": [
+1424,
+1169
+],
+"div": [
+90,
+9
+],
+"ex": [
+2780,
+24424
+]
+},
+"SoulCores/TalismanSpecial4": {
+"chaos": [
+20237,
+71170
+],
+"div": [
+1165,
+351
+],
+"ex": [
+5922,
+475030
+]
+},
+"SoulCores/TalismanSpecial5": {
+"chaos": [
+12900,
+17755
+],
+"div": [
+393,
+80
+],
+"ex": [
+9056,
+296687
+]
+},
+"SoulCores/TalismanSpecial6": {
+"chaos": [
+27736,
+72647
+],
+"div": [
+1287,
+472
+],
+"ex": [
+9770,
+645183
+]
+},
+"SoulCores/TalismanSpecial7": {
+"chaos": [
+1050,
+249600
+],
+"div": [
+5423,
+91240
+],
+"ex": [
+6,
+15625
+]
+},
+"SoulCores/TalismanStag": {
+"chaos": [
+1960,
+884
+],
+"div": [
+119,
+3
+],
+"ex": [
+4933,
+9137
+]
+},
+"SoulCores/TalismanWolf": {
+"chaos": [
+1577,
+596
+],
+"div": [
+129,
+9
+],
+"ex": [
+3439,
+4382
+]
+},
+"SoulCores/TecrodsGaze": {
+"chaos": [
+1867,
+860129
+],
+"div": [
+12402,
+388393
+],
+"ex": [
+32,
+177407
+]
+},
+"SoulCores/ThesisOfBlood": {
+"chaos": [
+14,
+13194
+],
+"div": [
+1280,
+127411
+]
+},
+"SoulCores/ThesisOfExperiments": {
+"chaos": [
+226,
+40353
+],
+"div": [
+1042,
+13773
+],
+"ex": [
+3,
+2521
+]
+},
+"SoulCores/ThesisOfSacrifice": {
+"chaos": [
+408,
+2673
+],
+"div": [
+99,
+61
+],
+"ex": [
+51,
+8638
+]
+},
+"SoulCores/ThesisOfSouls": {
+"chaos": [
+13,
+12253
+],
+"div": [
+1235,
+115345
+]
+},
+"SoulCores/UlamansGaze": {
+"chaos": [
+1808,
+232220
+],
+"div": [
+2800,
+24397
+],
+"ex": [
+18,
+38426
+]
+},
+"Ultimatum/TrialmasterKey1": {
+"chaos": [
+64027,
+246774
+],
+"div": [
+10238,
+2505
+],
+"ex": [
+16457,
+1438273
+]
+},
+"Ultimatum/TrialmasterKey2": {
+"chaos": [
+61759,
+314421
+],
+"div": [
+10419,
+3194
+],
+"ex": [
+15343,
+1600352
+]
+},
+"Ultimatum/TrialmasterKey3": {
+"chaos": [
+64985,
+318932
+],
+"div": [
+9674,
+2951
+],
+"ex": [
+14802,
+1456137
+]
+}
 },
 "game_hours": 72,
 "league": "Conquerors of Wraeclast",
